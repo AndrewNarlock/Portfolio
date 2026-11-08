@@ -328,3 +328,41 @@ styles default to black. Two fixes:
   rendering the graph with no CSS at all.
 - Every stylesheet link now ends in `?v=2`, so browsers fetch the new CSS. Raise the number
   on all five pages whenever a stylesheet changes.
+
+---
+
+## Entry 10 — 2026-11-08 — Artifact 4 page: pandas contribution
+
+**Tool:** Claude
+
+**What I asked:**
+Update the Artifact 4 page now that the group project is done. It should briefly explain how we
+formed a group, brainstormed ideas, picked an open source project (pandas) and used Claude to
+resolve an open issue. I gave Claude the session log from the pandas work (`LOG.md`) to draw
+the facts from.
+
+**What changed:**
+- `views/artifact-4.html` no longer says "In progress". The progress block and checklist were
+  replaced by two short blocks: forming the group and picking pandas, and fixing issue #71819
+  (`DataFrame.merge` raising a bare `KeyError`) with Claude Code. The facts come from the log:
+  the fix lives in `merge.py` instead of the shared helper in `generic.py`, it names the side
+  that is missing the key and lists the available columns and index levels, there are nine new
+  tests plus one updated test and a release note, and the full reshape and join suite passed
+  (3,062 passed, 0 failed) along with pre-commit. It links to the GitHub issue.
+- Card 04 on the home page now reads as a finished project: new description, a **View Project**
+  button (no more yellow in-progress dot) and a "GitHub issue" link, the same layout as cards
+  02 and 03. The git graph on the card is unchanged.
+- There is no pull request link yet, because the log shows nothing committed or pushed when it
+  was written. Add one to the page and the card once the pull request is open.
+- The `.project-status` checklist styles in `project.css` are no longer used by any page. They
+  are left in place in case a later artifact needs a progress update.
+
+**Follow-up: tidying before the push:**
+I asked Claude to make sure the log and README were up to date before pushing.
+- Card 04 still had the `card--placeholder` class, which dims a card's title. The "How to edit
+  a card" comment in `index.html` says to remove it once a card is filled in, so it is gone and
+  the title now matches cards 01–03. The git graph's code comment no longer calls the branch
+  "planned work". No stylesheet changed, so the `?v=2` links stay as they are.
+- `README.md` gained a Projects table (all five artifacts with their page, repo or issue link,
+  and status) and a "Changing a stylesheet" section explaining the `?v=` number, which was only
+  written down here before.

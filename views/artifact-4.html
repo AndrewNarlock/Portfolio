@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Artifact 04: Open Source Contribution | Andrew Narlock</title>
     <meta name="description"
-        content="Artifact 04 for TCSS 490, in progress: a group of three building something for an open source project on GitHub and submitting it as a pull request.">
+        content="Artifact 04 for TCSS 490: a group of three picked pandas, found an open issue about unclear merge errors, and wrote a fix for it with Claude Code.">
     <meta name="theme-color" content="#030504">
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,37 +58,47 @@
     <!-- ===================== PROJECT CONTENT ===================== -->
     <main id="main" class="project">
         <div class="project-title-wrap">
-            <p class="project-label">Artifact 04 &middot; In progress</p>
+            <p class="project-label">Artifact 04</p>
             <h1 class="project-title">Open Source Contribution</h1>
-            <p class="project-summary">A group project: the three of us will build something for an open source
-                project on GitHub and submit it as a pull request.</p>
+            <p class="project-summary">A group of three picked the pandas library, found an open issue, and wrote a
+                fix for it with Claude Code.</p>
         </div>
 
         <div class="project-content-container">
 
-            <!-- Progress update. Swap this block for a Reflection (and a link to the pull request)
-                 once the artifact is finished. -->
-            <section class="project-block" aria-labelledby="progress-head">
+            <section class="project-block" aria-labelledby="group-head">
                 <div class="project-text">
-                    <h2 id="progress-head">Progress So Far</h2>
-                    <p>This artifact is a group project. So far, the three of us have formed our group and
-                        talked through a few different ideas. We decided to contribute to an open source project
-                        on GitHub: pick a project, build something for it, and submit our work as a pull request.
-                        We have not chosen the project yet, so that is our next step. A link to the pull request
-                        will go here once it is open.</p>
+                    <h2 id="group-head">Forming the Group and Picking pandas</h2>
+                    <p>Artifact 4 is a group project, so the first step was forming a group of three. We talked
+                        through a few different ideas together, and in the end we decided to contribute to an open
+                        source project on GitHub instead of building something new from scratch. We picked pandas,
+                        the Python data analysis library, and chose one of its open issues to work on.</p>
+                </div>
+            </section>
 
-                    <ul class="project-status" aria-label="Status">
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Form a group of three</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Decide on an open source contribution</li>
-                        <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
-                                class="visually-hidden">Next:</span> Choose a project on GitHub</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Build our contribution</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Open a pull request</li>
-                    </ul>
+            <section class="project-block" aria-labelledby="fix-head">
+                <div class="project-text">
+                    <h2 id="fix-head">Fixing the Issue with Claude</h2>
+                    <p>The issue is #71819. When <code>DataFrame.merge</code> could not find a key column, it raised
+                        a bare <code>KeyError</code> with just the column name, so there was no way to tell whether
+                        the left or the right DataFrame was missing it. One of us claimed the issue on GitHub, and we
+                        worked on it with Claude Code.</p>
+                    <p>Claude traced the error back through the merge code and found that the bare error comes from
+                        a helper that the rest of pandas shares, so the fix went into <code>merge.py</code> instead.
+                        It is still a <code>KeyError</code>, but now it says which side is missing the key and lists
+                        the columns and index levels that are available, like
+                        <code>'customer_id' not found in right DataFrame. Available columns: ['id', 'name']</code>.
+                        Claude also wrote nine new tests, updated the one old test that checked the previous message,
+                        and added a release note.</p>
+                    <p>We ran the tests ourselves. The new tests pass, and so does the full reshape and join test
+                        suite, with 3,062 tests passing and none failing. pandas' pre-commit checks pass too. pandas
+                        also has a policy for AI-assisted contributions, which means disclosing the AI tool and
+                        reviewing the generated code before anything is submitted.</p>
+
+                    <div class="project-links">
+                        <a class="project-link" href="https://github.com/pandas-dev/pandas/issues/71819">View the
+                            issue on GitHub <span aria-hidden="true">&#8599;</span></a>
+                    </div>
                 </div>
             </section>
         </div>

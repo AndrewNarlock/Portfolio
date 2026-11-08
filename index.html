@@ -174,12 +174,12 @@
                         </div>
                     </li>
 
-                    <!-- ===== ARTIFACT 4 (in progress: links to a progress update) ===== -->
-                    <li class="card card--placeholder">
+                    <!-- ===== ARTIFACT 4 ===== -->
+                    <li class="card">
                         <div class="card-img card-img--placeholder" aria-hidden="true">
                             <span class="placeholder-num">04</span>
                             <!-- A git graph: the solid line is the upstream project, the dashed
-                                 branch is our planned work, and the ping marks where we are now.
+                                 branch is our pull request, and the ping marks where it branches off.
                                  The fill/stroke attributes are a fallback; home.css overrides them,
                                  but they keep the graph green if an old cached stylesheet loads. -->
                             <svg class="git-graph" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet">
@@ -208,12 +208,17 @@
                         <div class="card-body">
                             <p class="card-label">Artifact 04</p>
                             <h3 class="card-title">Open Source Contribution</h3>
-                            <p class="card-text">A group project in progress: three of us building something for an
-                                open source project on GitHub and submitting it as a pull request.</p>
+                            <p class="card-text">A group project: three of us picked pandas and wrote a fix for an
+                                open issue, with Claude Code helping on the code, tests and release note.</p>
                         </div>
-                        <a href="views/artifact-4.html" class="card-btn card-btn--progress">View Progress <span
+                        <a href="views/artifact-4.html" class="card-btn card-btn--tight">View Project <span
                                 aria-hidden="true">&rarr;</span><span class="visually-hidden">: Open Source
                                 Contribution</span></a>
+                        <div class="card-links">
+                            <a class="card-link" href="https://github.com/pandas-dev/pandas/issues/71819">GitHub
+                                issue <span aria-hidden="true">&#8599;</span><span class="visually-hidden">: pandas
+                                    issue 71819</span></a>
+                        </div>
                     </li>
 
                     <!-- ===== ARTIFACT 5 ===== -->
