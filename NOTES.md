@@ -366,3 +366,38 @@ I asked Claude to make sure the log and README were up to date before pushing.
 - `README.md` gained a Projects table (all five artifacts with their page, repo or issue link,
   and status) and a "Changing a stylesheet" section explaining the `?v=` number, which was only
   written down here before.
+
+---
+
+## Entry 11 — 2026-11-14 — Artifact 5 progress page: LiftBoard
+
+**Tool:** Claude
+
+**What I asked:**
+Update the Artifact 5 section with the first part of my final project, LiftBoard: an app where
+people post PRs at local gyms and compete for a spot on the leaderboard. We have done the
+scaffolding and the first phase, and the page should reflect that. I also gave Claude the
+assignment page, which asks for the portfolio link with the Artifact 5 card "showing where you
+are" at the end of each of Weeks 6 to 9.
+
+**What changed:**
+- New `views/artifact-5.html`, on the in-progress format the artifact 4 page used before it was
+  finished. The label reads "Artifact 05 · In progress". "The Idea" explains the app in one
+  paragraph, and "Progress So Far" covers the scaffolding (a build plan split into nine phases,
+  0 to 8, a `CLAUDE.md` with working agreements, a folder layout by feature) and what Phase 0
+  built. It ends with a checklist: plan, scaffold and Phase 0 done, Phase 1 (accounts and
+  profiles) next, Phases 2 to 8 to do. All facts come from the liftboard repo's README,
+  `CLAUDE.md`, `docs/PLAN.md` and git history.
+- Card 05 on the home page is now LiftBoard instead of the Pebble Town placeholder, with a
+  **View Progress** link and the yellow in-progress dot. Its image is an inline SVG gym
+  leaderboard in the style of card 04's git graph: three ranked bars and a dashed "you" bar
+  with a ping. Its colors are also set as `fill` / `stroke` attributes, so an old cached
+  stylesheet still shows it green.
+- The About terminal's `ls projects/` lists `liftboard` instead of `pebble-town`.
+- The Projects menu on every artifact page now lists 05.
+- `home.css` changed, so every stylesheet link went from `?v=2` to `?v=3`.
+- No link to the repo yet: `github.com/AndrewNarlock/liftboard` is private, so a link would
+  404 for visitors. Add one (or a demo video) once it is public.
+- `assets/img/pebble-town-card.jpg` and `pebble-town-map.jpg` were no longer used by any page
+  (a search of every HTML, CSS and JS file found no references), so they were deleted.
+- Checked in headless Edge at desktop width and in a 390px iframe: no horizontal scrolling.

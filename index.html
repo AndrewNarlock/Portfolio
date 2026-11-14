@@ -24,8 +24,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles/base.css?v=2">
-    <link rel="stylesheet" href="styles/home.css?v=2">
+    <link rel="stylesheet" href="styles/base.css?v=3">
+    <link rel="stylesheet" href="styles/home.css?v=3">
 </head>
 
 <body>
@@ -223,15 +223,39 @@
 
                     <!-- ===== ARTIFACT 5 ===== -->
                     <li class="card">
-                        <img class="card-img" src="assets/img/pebble-town-card.jpg" alt="" width="1200"
-                            height="693">
+                        <div class="card-img card-img--placeholder" aria-hidden="true">
+                            <span class="placeholder-num">05</span>
+                            <!-- A gym leaderboard: three ranked lifts, and a dashed "you" bar still
+                                 climbing, with a ping where it will grow from. As on card 04, the
+                                 fill/stroke attributes are a fallback that home.css overrides. -->
+                            <svg class="lb-graph" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet">
+                                <text class="git-label" x="284" y="24" text-anchor="end" fill="#8ea398">gym
+                                    board</text>
+                                <text class="git-label" x="24" y="54" fill="#8ea398">#1</text>
+                                <text class="git-label" x="24" y="84" fill="#8ea398">#2</text>
+                                <text class="git-label" x="24" y="114" fill="#8ea398">#3</text>
+                                <text class="git-label" x="24" y="144" fill="#8ea398">you</text>
+                                <rect class="lb-bar" x="64" y="44" width="212" height="12" rx="2" fill="#00ff66" />
+                                <rect class="lb-bar lb-bar--2" x="64" y="74" width="176" height="12" rx="2"
+                                    fill="#00ff66" fill-opacity="0.7" />
+                                <rect class="lb-bar lb-bar--3" x="64" y="104" width="140" height="12" rx="2"
+                                    fill="#00ff66" fill-opacity="0.45" />
+                                <rect class="lb-bar--you" x="64" y="134" width="84" height="12" rx="2" fill="none"
+                                    stroke="#00ff66" stroke-width="2" stroke-dasharray="5 6" />
+                                <circle class="git-ping" cx="148" cy="140" r="6" fill="none" stroke="#00ff66" />
+                                <circle class="git-ping git-ping--late" cx="148" cy="140" r="6" fill="none"
+                                    stroke="#00ff66" />
+                            </svg>
+                        </div>
                         <div class="card-body">
                             <p class="card-label">Artifact 05</p>
-                            <h3 class="card-title">Pebble Town</h3>
-                            <p class="card-text">A browser MMO: accounts, characters, five live worlds, and a
-                                walkable town where players chat, work and gamble together over WebSockets.</p>
+                            <h3 class="card-title">LiftBoard</h3>
+                            <p class="card-text">My moonshot: a mobile app where lifters log lifts at real gyms
+                                and compete on each gym's leaderboard. The plan and foundations are built; accounts
+                                are next.</p>
                         </div>
-                        <span class="card-btn is-disabled" aria-disabled="true">In progress</span>
+                        <a href="views/artifact-5.html" class="card-btn card-btn--progress">View Progress <span
+                                aria-hidden="true">&rarr;</span><span class="visually-hidden">: LiftBoard</span></a>
                     </li>
                 </ul>
 
@@ -282,7 +306,7 @@
                             <p class="t-line t-out" style="--d: 3.65s">user-centered design, web development</p>
                             <p class="t-line t-cmd-line" style="--d: 3.95s"><span class="t-prompt">$</span> <span
                                     class="t-cmd" style="--n: 12">ls projects/</span></p>
-                            <p class="t-line t-list" style="--d: 4.85s"><span>portfolio</span><span>infection</span><span>deadline-widget</span><span>open-source-pr</span><span>pebble-town</span>
+                            <p class="t-line t-list" style="--d: 4.85s"><span>portfolio</span><span>infection</span><span>deadline-widget</span><span>open-source-pr</span><span>liftboard</span>
                             </p>
                             <p class="t-line t-cmd-line" style="--d: 5.15s"><span class="t-prompt">$</span> <span
                                     class="caret"></span></p>

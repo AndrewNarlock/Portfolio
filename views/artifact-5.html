@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Artifact 05: LiftBoard | Andrew Narlock</title>
+    <meta name="description"
+        content="Artifact 05 for TCSS 490, in progress: LiftBoard, a mobile app where lifters log lifts at real gyms and compete for a spot on each gym's leaderboard.">
+    <meta name="theme-color" content="#030504">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css?v=3">
+    <link rel="stylesheet" href="../styles/project.css?v=3">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="site-nav">
+        <nav class="nav-container" aria-label="Main">
+            <a href="../index.html" class="logo" aria-label="Andrew Narlock, home">
+                <span class="logo-prompt" aria-hidden="true">&gt;</span>
+                <span class="logo-text">andrew narlock</span>
+                <span class="logo-cursor" aria-hidden="true"></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="menu-bars" aria-hidden="true"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+
+            <ul class="links" id="nav-links">
+                <li><a href="../index.html" class="nav-item">Home</a></li>
+                <li class="dropdown">
+                    <button class="nav-item dropdown-toggle" type="button" aria-expanded="false"
+                        aria-controls="projects-menu">Projects <span aria-hidden="true">&#9662;</span></button>
+                    <ul class="item-container" id="projects-menu">
+                        <!-- Add a link here each time an artifact gets a page -->
+                        <li><a href="./artifact-1.html" class="item-text">01 &middot; Portfolio Website</a></li>
+                        <li><a href="./artifact-2.html" class="item-text">02 &middot; Infection</a></li>
+                        <li><a href="./artifact-3.html" class="item-text">03 &middot; Deadline Widget</a></li>
+                        <li><a href="./artifact-4.html" class="item-text">04 &middot; Open Source Contribution</a></li>
+                        <li><a href="./artifact-5.html" class="item-text" aria-current="page">05 &middot;
+                                LiftBoard</a></li>
+                        <li><a href="../index.html#projects" class="item-text">All projects</a></li>
+                    </ul>
+                </li>
+                <li><a href="../index.html#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== PROJECT CONTENT ===================== -->
+    <main id="main" class="project">
+        <div class="project-title-wrap">
+            <p class="project-label">Artifact 05 &middot; In progress</p>
+            <h1 class="project-title">LiftBoard</h1>
+            <p class="project-summary">A mobile app where lifters log their lifts at real gyms and compete for a
+                spot on each gym's leaderboard.</p>
+        </div>
+
+        <div class="project-content-container">
+
+            <section class="project-block" aria-labelledby="idea-head">
+                <div class="project-text">
+                    <h2 id="idea-head">The Idea</h2>
+                    <p>LiftBoard works like Strava segments, but for lifting. You open a map of nearby gyms, tap
+                        one, and see its record board for squat, bench press, deadlift and overhead press, with
+                        filters for age group, weight class and gender. Log a lift at that gym and you can watch
+                        your rank move. Later, a lift with an approved video goes on a Verified board, kept
+                        separate from the Unverified one. LiftBoard is a working name.</p>
+                </div>
+            </section>
+
+            <!-- Progress update. Update the paragraph and checklist at each weekly checkpoint, and swap
+                 this block for a Reflection (and a link) once the artifact is finished. -->
+            <section class="project-block" aria-labelledby="progress-head">
+                <div class="project-text">
+                    <h2 id="progress-head">Progress So Far</h2>
+                    <p>This project is too big to keep in my head, or in an agent's, all at once, so it started with
+                        scaffolding. First came a written build plan that covers the data model, features,
+                        security and testing, and splits the work into nine phases (0 to 8). Next came a
+                        <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
+                        feature, no secrets in the repo), and a folder layout organized by feature.</p>
+                    <p>Phase 0, the foundations, is now built. It has a Java Spring Boot API with a health
+                        endpoint, a shared error format and automated architecture rules, plus PostgreSQL with
+                        PostGIS running in Docker Compose. There is also an Expo (React Native) app whose API client
+                        is generated from the backend's OpenAPI contract. The app and server already talk to each
+                        other: the app opens on a screen that says <strong>Connected</strong> and shows the server
+                        version. CI workflows run the backend, mobile and security checks, a deploy script targets
+                        one small server, and five short decision records explain the bigger choices. Next up is
+                        Phase 1: accounts and profiles.</p>
+
+                    <ul class="project-status" aria-label="Status">
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Write the build plan and split it into phases</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Scaffold the repo and CLAUDE.md</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 0: backend, app, database and CI</li>
+                        <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
+                                class="visually-hidden">Next:</span> Phase 1: accounts and profiles</li>
+                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
+                                class="visually-hidden">To do:</span> Phases 2&ndash;3: gym map, lift logging and
+                            leaderboards</li>
+                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
+                                class="visually-hidden">To do:</span> Phases 4&ndash;6: feed, moderation and
+                            release</li>
+                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
+                                class="visually-hidden">To do:</span> Phases 7&ndash;8: lift videos and Premium</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Designed by Andrew Narlock</p>
+    </footer>
+
+    <script src="../scripts/navigation.js" defer></script>
+</body>
+
+</html>
