@@ -401,3 +401,23 @@ are" at the end of each of Weeks 6 to 9.
 - `assets/img/pebble-town-card.jpg` and `pebble-town-map.jpg` were no longer used by any page
   (a search of every HTML, CSS and JS file found no references), so they were deleted.
 - Checked in headless Edge at desktop width and in a 390px iframe: no horizontal scrolling.
+
+---
+
+## Entry 12 — 2026-11-22 — Artifact 5 update: most of Phase 1
+
+**Tool:** Claude
+
+**What I asked:**
+Update the Artifact 5 page with what I got done this week. I only got through most of Phase 1,
+and the update can be very concise.
+
+**What changed:**
+- `views/artifact-5.html`: the Phase 0 paragraph is shortened to two sentences, and a new
+  paragraph covers Phase 1 (accounts and profiles): the security model written first, then the
+  backend (email sign-up, login, Apple and Google sign-in, refresh-token rotation, password
+  reset, profiles, avatars, data export, account deletion) and the app screens. The test counts
+  (313 backend, 130 app) come from the liftboard commit messages.
+- The checklist marks Phase 1 done and makes "finish Phase 1" the next item, since two pieces are
+  still open: Google sign-in in the app (it needs OAuth client ids) and a test on a real phone.
+- `README.md` Projects table status updated. No stylesheet changed, so the `?v=3` links stay.

@@ -88,14 +88,17 @@
                         security and testing, and splits the work into nine phases (0 to 8). Next came a
                         <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
                         feature, no secrets in the repo), and a folder layout organized by feature.</p>
-                    <p>Phase 0, the foundations, is now built. It has a Java Spring Boot API with a health
-                        endpoint, a shared error format and automated architecture rules, plus PostgreSQL with
-                        PostGIS running in Docker Compose. There is also an Expo (React Native) app whose API client
-                        is generated from the backend's OpenAPI contract. The app and server already talk to each
-                        other: the app opens on a screen that says <strong>Connected</strong> and shows the server
-                        version. CI workflows run the backend, mobile and security checks, a deploy script targets
-                        one small server, and five short decision records explain the bigger choices. Next up is
-                        Phase 1: accounts and profiles.</p>
+                    <p>Phase 0, the foundations, is built: a Java Spring Boot API, PostgreSQL with PostGIS in
+                        Docker Compose, and an Expo (React Native) app that talks to the server, with CI checks
+                        and a deploy script.</p>
+                    <p>This week was most of Phase 1, accounts and profiles. I wrote the security model first, then
+                        built the backend: email sign-up with an emailed code, login, Sign in with Apple and
+                        Google, refresh-token rotation that catches stolen tokens, password reset, profiles and
+                        settings, avatar uploads, data export and account deletion. 313 backend tests cover token
+                        theft, brute force and access to other users' data. The app now has sign-up, sign-in,
+                        profile and settings screens, with the session kept in the phone's secure storage and
+                        130 tests. Still open: Google sign-in in the app (it needs OAuth client ids) and
+                        a check on a real phone.</p>
 
                     <ul class="project-status" aria-label="Status">
                         <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
@@ -104,8 +107,12 @@
                                 class="visually-hidden">Done:</span> Scaffold the repo and CLAUDE.md</li>
                         <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
                                 class="visually-hidden">Done:</span> Phase 0: backend, app, database and CI</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 1: backend, sign-in and profile screens
+                        </li>
                         <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
-                                class="visually-hidden">Next:</span> Phase 1: accounts and profiles</li>
+                                class="visually-hidden">Next:</span> Finish Phase 1: Google sign-in in the app and a
+                            real-phone test</li>
                         <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
                                 class="visually-hidden">To do:</span> Phases 2&ndash;3: gym map, lift logging and
                             leaderboards</li>
