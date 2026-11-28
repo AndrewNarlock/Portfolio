@@ -14,8 +14,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../styles/base.css?v=3">
-    <link rel="stylesheet" href="../styles/project.css?v=3">
+    <link rel="stylesheet" href="../styles/base.css?v=4">
+    <link rel="stylesheet" href="../styles/project.css?v=4">
 </head>
 
 <body>
@@ -70,15 +70,91 @@
             <section class="project-block" aria-labelledby="idea-head">
                 <div class="project-text">
                     <h2 id="idea-head">The Idea</h2>
-                    <p>LiftBoard works like Strava segments, but for lifting. You open a map of nearby gyms, tap
-                        one, and see its record board for squat, bench press, deadlift and overhead press, with
+                    <p>In LiftBoard, you open a map of nearby gyms, tap one, and see its record board for squat, bench press, deadlift and overhead press, with
                         filters for age group, weight class and gender. Log a lift at that gym and you can watch
                         your rank move. Later, a lift with an approved video goes on a Verified board, kept
                         separate from the Unverified one. LiftBoard is a working name.</p>
                 </div>
             </section>
 
-            <!-- Progress update. Update the paragraph and checklist at each weekly checkpoint, and swap
+            <!-- Screenshot carousel. A native scrolling list (scroll-snap), so it works with touch,
+                 trackpads and the keyboard even without JavaScript; scripts/screenshot-carousel.js adds
+                 the arrow buttons and the counter. To add a screenshot, copy one <li class="shot">. -->
+            <section class="project-block" aria-labelledby="shots-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="shots-head">On a Real Phone</h2>
+                    <p>Screenshots from my Android phone, covering Phases 1 to 3. The Phase 4 feed is not shown
+                        yet.</p>
+
+                    <div class="shots" role="region" aria-roledescription="carousel"
+                        aria-label="LiftBoard screenshots">
+                        <button class="shots-btn prev" type="button" aria-controls="shots-track" disabled>
+                            <span aria-hidden="true">&lsaquo;</span><span class="visually-hidden">Previous
+                                screenshots</span></button>
+
+                        <ul class="shots-track" id="shots-track" tabindex="0" aria-label="Screenshots, scroll sideways">
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-map.jpg" width="540" height="1170"
+                                        alt="The map home screen: gyms around University Place shown as numbered blue clusters, with a search bar, a Missing a gym? button and a Log a lift button.">
+                                    <figcaption>Gym map</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-gym.jpg" width="540" height="1170"
+                                        alt="A gym tapped on the map: a panel for LA Fitness with its address, the squat record of 320 pounds, and Open gym and Log a lift buttons.">
+                                    <figcaption>Gym panel and record</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-board.jpg" width="540" height="1170"
+                                        alt="A gym's squat board: board picker for squat, bench, deadlift, overhead press and total, a Beat this card saying you hold first place in your bracket, and two ranked lifters.">
+                                    <figcaption>Gym leaderboard</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-profile.jpg" width="540" height="1170"
+                                        alt="A lifter's profile: avatar initial, username, division, body weight and profile visibility, a Log a lift button and best lifts.">
+                                    <figcaption>Profile</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-stats.jpg" width="540" height="1170"
+                                        alt="Further down the profile: gym records at two gyms, a progress chart of estimated one-rep max per day, and recent lifts with a delete option.">
+                                    <figcaption>Records and progress</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-edit-profile.jpg" width="540" height="1170"
+                                        alt="The edit profile form: display name, bio, height, body weight, date of birth and leaderboard division, with notes on which fields stay private.">
+                                    <figcaption>Edit profile</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-settings.jpg" width="540" height="1170"
+                                        alt="Settings: units, who can see your lifts and posts, switches to hide your age group and weight class or leave the leaderboards, and buttons to download your data and log out.">
+                                    <figcaption>Settings and privacy</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+
+                        <button class="shots-btn next" type="button" aria-controls="shots-track">
+                            <span aria-hidden="true">&rsaquo;</span><span class="visually-hidden">Next
+                                screenshots</span></button>
+
+                        <p class="shots-count" aria-hidden="true"></p>
+                        <p class="shots-status visually-hidden" aria-live="polite"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress update. Update the paragraphs and checklist at each weekly checkpoint, and swap
                  this block for a Reflection (and a link) once the artifact is finished. -->
             <section class="project-block" aria-labelledby="progress-head">
                 <div class="project-text">
@@ -88,17 +164,29 @@
                         security and testing, and splits the work into nine phases (0 to 8). Next came a
                         <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
                         feature, no secrets in the repo), and a folder layout organized by feature.</p>
-                    <p>Phase 0, the foundations, is built: a Java Spring Boot API, PostgreSQL with PostGIS in
-                        Docker Compose, and an Expo (React Native) app that talks to the server, with CI checks
-                        and a deploy script.</p>
-                    <p>This week was most of Phase 1, accounts and profiles. I wrote the security model first, then
-                        built the backend: email sign-up with an emailed code, login, Sign in with Apple and
-                        Google, refresh-token rotation that catches stolen tokens, password reset, profiles and
-                        settings, avatar uploads, data export and account deletion. 313 backend tests cover token
-                        theft, brute force and access to other users' data. The app now has sign-up, sign-in,
-                        profile and settings screens, with the session kept in the phone's secure storage and
-                        130 tests. Still open: Google sign-in in the app (it needs OAuth client ids) and
-                        a check on a real phone.</p>
+                    <p>Phase 0 built the foundations: a Java Spring Boot API, PostgreSQL with PostGIS, and an Expo
+                        (React Native) app, with CI checks and a deploy script. Phase 1 added accounts and
+                        profiles. I wrote the security model before building them, and 313 backend tests cover
+                        token theft, brute force and access to other users' data.</p>
+                    <p><strong>Real-phone check:</strong> Phase 1 passed on my Android phone on 25 November, and
+                        Phases 2 and 3 passed on 27 November (the screenshots above). Since Phase 2 the app needs
+                        its own development build, because Expo Go can no longer open it. Google sign-in is still
+                        missing from the app: the server supports it, but the app needs Google OAuth client ids
+                        first.</p>
+                    <p>This week covered Phases 2 to 4. Phase 2 is the gym map: gyms imported from OpenStreetMap,
+                        search by name or address, and forms to suggest a missing gym or report a wrong one.
+                        Phase 3 is lifts and leaderboards: logging a lift with server-side checks (1 to 10 reps,
+                        20 lifts a day, a recent body weight), per-gym boards with filters for division, age group
+                        and weight class, a "Beat this" card, gym records, and lift stats on the profile. To test
+                        the boards at scale, I had Claude build a test database of 500 gyms, 100,000 lifters and
+                        1,000,000 lifts. With 8 clients at once on my PC, 95% of board requests return within
+                        34&nbsp;ms.</p>
+                    <p>Phase 4, the feed and social features, is built and passes its automated tests: follows and
+                        follow requests, friends, blocks, people search, record and photo posts, likes, comments,
+                        and Following, Friends and Nearby feeds. A test checks that a blocked user disappears from
+                        every endpoint. With 3 million follows and 502,000 posts in the test database, 95% of feed
+                        requests return within 68&nbsp;ms, well under the plan's 250&nbsp;ms target. Next it needs
+                        its own check on my phone.</p>
 
                     <ul class="project-status" aria-label="Status">
                         <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
@@ -108,17 +196,18 @@
                         <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
                                 class="visually-hidden">Done:</span> Phase 0: backend, app, database and CI</li>
                         <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 1: backend, sign-in and profile screens
-                        </li>
+                                class="visually-hidden">Done:</span> Phase 1: accounts and profiles, checked on a
+                            real phone</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 2: gym map and search</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 3: lift logging and leaderboards</li>
                         <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
-                                class="visually-hidden">Next:</span> Finish Phase 1: Google sign-in in the app and a
-                            real-phone test</li>
+                                class="visually-hidden">Next:</span> Phase 4: feed and social is built; next is
+                            the phone check</li>
                         <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Phases 2&ndash;3: gym map, lift logging and
-                            leaderboards</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Phases 4&ndash;6: feed, moderation and
-                            release</li>
+                                class="visually-hidden">To do:</span> Phases 5&ndash;6: moderation, notifications
+                            and release</li>
                         <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
                                 class="visually-hidden">To do:</span> Phases 7&ndash;8: lift videos and Premium</li>
                     </ul>
@@ -132,6 +221,7 @@
     </footer>
 
     <script src="../scripts/navigation.js" defer></script>
+    <script src="../scripts/screenshot-carousel.js" defer></script>
 </body>
 
 </html>

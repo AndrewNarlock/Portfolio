@@ -16,11 +16,11 @@ The site started as Artifact 1 for TCSS 490 (Autumn 2026), and the five project 
 | 02 | Infection: a multiplayer tag game in the browser ([repo](https://github.com/AndrewNarlock/infection-game)) | `views/artifact-2.html` | Done |
 | 03 | Deadline Widget: a Python desktop widget built with Claude ([repo](https://github.com/AndrewNarlock/deadline-widget)) | `views/artifact-3.html` | Done |
 | 04 | Open Source Contribution: a group fix for pandas issue [#71819](https://github.com/pandas-dev/pandas/issues/71819) | `views/artifact-4.html` | Done (pull request link to come) |
-| 05 | LiftBoard: a mobile app with per-gym lifting leaderboards (repo is private for now) | `views/artifact-5.html` | In progress (Phase 0 built, most of Phase 1 of phases 0–8) |
+| 05 | LiftBoard: a mobile app with per-gym lifting leaderboards (repo is private for now) | `views/artifact-5.html` | In progress (Phases 0–3 done and checked on a phone, Phase 4 built; phases 0–8) |
 
 ## Changing a stylesheet
 
-GitHub Pages lets browsers cache files for 10 minutes, so a visitor can get a new page with an old stylesheet. Every stylesheet link ends in a version number (`styles/home.css?v=3`). When a stylesheet changes, raise that number on all six pages (`index.html` and the five `views/artifact-*.html` pages) so browsers fetch the new file.
+GitHub Pages lets browsers cache files for 10 minutes, so a visitor can get a new page with an old stylesheet. Every stylesheet link ends in a version number (`styles/home.css?v=4`). When a stylesheet changes, raise that number on all six pages (`index.html` and the five `views/artifact-*.html` pages) so browsers fetch the new file.
 
 ## Versions
 

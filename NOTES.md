@@ -421,3 +421,50 @@ and the update can be very concise.
 - The checklist marks Phase 1 done and makes "finish Phase 1" the next item, since two pieces are
   still open: Google sign-in in the app (it needs OAuth client ids) and a test on a real phone.
 - `README.md` Projects table status updated. No stylesheet changed, so the `?v=3` links stay.
+
+---
+
+## Entry 13 — 2026-11-28 — Artifact 5 update: Phases 2 to 4, phone check and screenshots
+
+**Tool:** Claude
+
+**What I asked:**
+Update the Artifact 5 page for this week: Claude built up to Phase 4. Add my screenshots from the
+app (the `mobilepics` folder) to the page as a carousel. My professor's note on the last version
+was: "You wrote the security model before building accounts, and 313 backend tests cover token
+theft, brute force and access to other users' data. Next week, note on the card how the check on a
+real phone goes."
+
+**What changed:**
+- New "On a Real Phone" block on `views/artifact-5.html`: a carousel of seven screenshots (gym
+  map, gym panel, gym leaderboard, profile, records and progress, edit profile, settings). It is a
+  native scroll-snap list, so it works with touch, trackpads, the keyboard and without JavaScript.
+  The new `scripts/screenshot-carousel.js` adds the arrow buttons, a "1–3 of 7" counter and a polite
+  screen reader announcement after the visitor moves it. It shows three screens on wide screens,
+  two on tablets and one on phones, with the arrows below on phones. Each image has alt text that
+  describes the screen.
+- The screenshots were resized from 1080×2340 to 540×1170 (3.1 MB down to about 480 KB) and saved
+  as `assets/img/liftboard-*.jpg`. `login.jpg` actually shows the Edit profile screen, so it is
+  named and captioned that way.
+- "Progress So Far" now covers Phases 0 to 4. Phases 0 and 1 are shortened, keeping the security
+  model and the 313 tests the professor pointed out. A "Real-phone check" paragraph reports the
+  result: Phase 1 passed on 25 November and Phases 2 and 3 on 27 November, the app now needs its
+  own development build, and Google sign-in is still missing from the app (it needs OAuth client
+  ids). New paragraphs cover Phase 2 (gym map), Phase 3 (lifts and leaderboards, with the
+  1,000,000-lift load test: board p95 34 ms at 8 clients) and Phase 4 (feed and social, built and
+  passing its automated tests, feed p95 68 ms at 20 clients against a 250 ms target, waiting for
+  its phone check). The facts come from the liftboard commit messages, `README.md`, `CLAUDE.md`,
+  `mobile/README.md` and `tools/loadtest/README.md`.
+- The checklist marks Phases 1 to 3 done, makes the Phase 4 phone check the next item, and lists
+  Phases 5–6 and 7–8 as to do.
+- Card 05 on the home page now says how the phone check went, as the professor asked. It keeps
+  the in-progress dot, since the artifact is not finished.
+- `project.css` changed, so every stylesheet link went from `?v=3` to `?v=4`. `README.md` Projects
+  table status and the `?v=` example were updated to match.
+- "The Idea" no longer compares LiftBoard to Strava segments, matching the liftboard plan, which
+  dropped that comparison on 25 November.
+- Phase 4 is not committed in the liftboard repo yet (it is all in the working tree), so the page
+  calls it built but not done, the same way the repo's own `CLAUDE.md` does.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
