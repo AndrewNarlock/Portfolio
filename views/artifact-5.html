@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Artifact 05: LiftBoard | Andrew Narlock</title>
     <meta name="description"
-        content="Artifact 05 for TCSS 490, in progress: LiftBoard, a mobile app where lifters log lifts at real gyms and compete for a spot on each gym's leaderboard.">
+        content="Artifact 05 for TCSS 490: LiftBoard, a mobile app where lifters log lifts at real gyms and compete for a spot on each gym's leaderboard. Mostly complete and ready for a beta release.">
     <meta name="theme-color" content="#030504">
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,8 +14,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../styles/base.css?v=4">
-    <link rel="stylesheet" href="../styles/project.css?v=4">
+    <link rel="stylesheet" href="../styles/base.css?v=5">
+    <link rel="stylesheet" href="../styles/project.css?v=5">
 </head>
 
 <body>
@@ -59,7 +59,7 @@
     <!-- ===================== PROJECT CONTENT ===================== -->
     <main id="main" class="project">
         <div class="project-title-wrap">
-            <p class="project-label">Artifact 05 &middot; In progress</p>
+            <p class="project-label">Artifact 05 &middot; Ready for beta</p>
             <h1 class="project-title">LiftBoard</h1>
             <p class="project-summary">A mobile app where lifters log their lifts at real gyms and compete for a
                 spot on each gym's leaderboard.</p>
@@ -70,81 +70,144 @@
             <section class="project-block" aria-labelledby="idea-head">
                 <div class="project-text">
                     <h2 id="idea-head">The Idea</h2>
-                    <p>In LiftBoard, you open a map of nearby gyms, tap one, and see its record board for squat, bench press, deadlift and overhead press, with
-                        filters for age group, weight class and gender. Log a lift at that gym and you can watch
-                        your rank move. Later, a lift with an approved video goes on a Verified board, kept
-                        separate from the Unverified one. LiftBoard is a working name.</p>
+                    <p>In LiftBoard, you open a map of nearby gyms, tap one, and see its record boards for squat,
+                        bench press, deadlift and the total of all three, with filters for division, age group and
+                        weight class. Log a lift at that gym and you can watch your rank move. Followers see your
+                        records in their feed, and you get a notification when someone passes you on a board.
+                        LiftBoard is a working name.</p>
                 </div>
             </section>
 
-            <!-- Screenshot carousel. A native scrolling list (scroll-snap), so it works with touch,
-                 trackpads and the keyboard even without JavaScript; scripts/screenshot-carousel.js adds
-                 the arrow buttons and the counter. To add a screenshot, copy one <li class="shot">. -->
-            <section class="project-block" aria-labelledby="shots-head">
+            <!-- Screenshot carousels. Each is a native scrolling list (scroll-snap), so it works with touch,
+                 trackpads and the keyboard even without JavaScript; scripts/screenshot-carousel.js adds the
+                 arrow buttons and the counter to every .shots block. To add a screenshot, copy one
+                 <li class="shot">. Each track needs its own id for the buttons' aria-controls. -->
+            <section class="project-block" aria-labelledby="beta-head">
                 <div class="project-text project-text--wide">
-                    <h2 id="shots-head">On a Real Phone</h2>
-                    <p>Screenshots from my Android phone, covering Phases 1 to 3. The Phase 4 feed is not shown
-                        yet.</p>
+                    <h2 id="beta-head">The Beta Build</h2>
+                    <p>Screenshots from my Android phone on 4 December, after the redesign, in the dark and
+                        light themes.</p>
 
                     <div class="shots" role="region" aria-roledescription="carousel"
-                        aria-label="LiftBoard screenshots">
-                        <button class="shots-btn prev" type="button" aria-controls="shots-track" disabled>
+                        aria-label="LiftBoard beta screenshots">
+                        <button class="shots-btn prev" type="button" aria-controls="beta-track" disabled>
                             <span aria-hidden="true">&lsaquo;</span><span class="visually-hidden">Previous
                                 screenshots</span></button>
 
-                        <ul class="shots-track" id="shots-track" tabindex="0" aria-label="Screenshots, scroll sideways">
+                        <ul class="shots-track" id="beta-track" tabindex="0" aria-label="Beta screenshots, scroll sideways">
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-map.jpg" width="540" height="1170"
-                                        alt="The map home screen: gyms around University Place shown as numbered blue clusters, with a search bar, a Missing a gym? button and a Log a lift button.">
-                                    <figcaption>Gym map</figcaption>
+                                    <img src="../assets/img/liftboard-beta-map-dark.jpg" width="540" height="1170"
+                                        alt="The map home screen in the dark theme: numbered gym clusters around University Place, a Find a gym search bar, a Missing a gym? button, and bottom tabs for Map, Feed, a round plus button to log a lift, Inbox and You.">
+                                    <figcaption>Map, dark theme</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-gym.jpg" width="540" height="1170"
-                                        alt="A gym tapped on the map: a panel for LA Fitness with its address, the squat record of 320 pounds, and Open gym and Log a lift buttons.">
-                                    <figcaption>Gym panel and record</figcaption>
+                                    <img src="../assets/img/liftboard-beta-map-light.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The map in the light theme, zoomed in to show gyms by name, such as University Place Crossfit, with 7 unread notifications on the Inbox tab.">
+                                    <figcaption>Map, light theme</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-board.jpg" width="540" height="1170"
-                                        alt="A gym's squat board: board picker for squat, bench, deadlift, overhead press and total, a Beat this card saying you hold first place in your bracket, and two ranked lifters.">
-                                    <figcaption>Gym leaderboard</figcaption>
+                                    <img src="../assets/img/liftboard-beta-board-squat.jpg" width="540" height="1170"
+                                        alt="A gym's squat board: plate-colored buttons for squat, bench, deadlift and total, filters for division, age and time, a Beat this card saying you lead by 55 pounds, and a blue first-place card at 405 pounds.">
+                                    <figcaption>Squat board, first place</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-profile.jpg" width="540" height="1170"
-                                        alt="A lifter's profile: avatar initial, username, division, body weight and profile visibility, a Log a lift button and best lifts.">
-                                    <figcaption>Profile</figcaption>
+                                    <img src="../assets/img/liftboard-beta-board-light.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The squat board in the light theme before a new lift: the Beat this card says you are 5th, and that 352 pounds for one rep or 351 for two takes first place.">
+                                    <figcaption>Beat this, light theme</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-stats.jpg" width="540" height="1170"
-                                        alt="Further down the profile: gym records at two gyms, a progress chart of estimated one-rep max per day, and recent lifts with a delete option.">
-                                    <figcaption>Records and progress</figcaption>
+                                    <img src="../assets/img/liftboard-beta-board-deadlift.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The deadlift board in red: you lead by 90 pounds, with a red first-place card at 495 pounds.">
+                                    <figcaption>Deadlift board</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-edit-profile.jpg" width="540" height="1170"
-                                        alt="The edit profile form: display name, bio, height, body weight, date of birth and leaderboard division, with notes on which fields stay private.">
-                                    <figcaption>Edit profile</figcaption>
+                                    <img src="../assets/img/liftboard-beta-board-total.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The total board: a first-place card for 1,215 pounds (405 + 315 + 495), three more lifters below, and a note that the board is unverified until video verification arrives.">
+                                    <figcaption>Total board</figcaption>
                                 </figure>
                             </li>
                             <li class="shot">
                                 <figure>
-                                    <img src="../assets/img/liftboard-settings.jpg" width="540" height="1170"
-                                        alt="Settings: units, who can see your lifts and posts, switches to hide your age group and weight class or leave the leaderboards, and buttons to download your data and log out.">
-                                    <figcaption>Settings and privacy</figcaption>
+                                    <img src="../assets/img/liftboard-beta-lift-logged.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="After logging a 405-pound squat: a banner saying you hold the squat record at University Place Crossfit, an optional caption, a choice of everyone or followers only, and Post it, See the board and Log another buttons.">
+                                    <figcaption>Lift logged</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-feed.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The feed: record posts from other lifters, such as a 350-pound squat that entered the board in first place, and a text post saying Good day to PR!, each with likes, comments and a Report link.">
+                                    <figcaption>Feed</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-post.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="A record post for a 315-pound deadlift that holds first place at the gym, shared with followers only, with 2 likes, one comment and a box to add a comment.">
+                                    <figcaption>Post and comments</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-inbox.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The Inbox in the light theme: notifications that people followed you, liked and commented on your post, and passed you on the squat, bench and deadlift boards.">
+                                    <figcaption>Inbox</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-profile.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The profile in the dark theme: follower, following and friend counts, and record cards for a 405-pound squat, 315-pound bench and 495-pound deadlift, each with a small progress chart.">
+                                    <figcaption>Profile and records</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-profile-light.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The same profile in the light theme, taken earlier in the session when the best lifts were lower.">
+                                    <figcaption>Profile, light theme</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-find-lifters.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="Find lifters: a search by name with one matching account.">
+                                    <figcaption>Find lifters</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-beta-settings.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="Settings: a theme choice of system, light or dark, units, who can see your lifts and posts, privacy switches for the leaderboards, and links to blocked lifters and push notifications.">
+                                    <figcaption>Settings</figcaption>
                                 </figure>
                             </li>
                         </ul>
 
-                        <button class="shots-btn next" type="button" aria-controls="shots-track">
+                        <button class="shots-btn next" type="button" aria-controls="beta-track">
                             <span aria-hidden="true">&rsaquo;</span><span class="visually-hidden">Next
                                 screenshots</span></button>
 
@@ -154,63 +217,156 @@
                 </div>
             </section>
 
-            <!-- Progress update. Update the paragraphs and checklist at each weekly checkpoint, and swap
-                 this block for a Reflection (and a link) once the artifact is finished. -->
-            <section class="project-block" aria-labelledby="progress-head">
+            <!-- Status. Swap this block for a Reflection (and a store link) once the artifact is finished. -->
+            <section class="project-block" aria-labelledby="status-head">
                 <div class="project-text">
-                    <h2 id="progress-head">Progress So Far</h2>
+                    <h2 id="status-head">Where It Stands</h2>
+                    <p>LiftBoard is mostly complete and ready for a beta release. Phases 0 to 5 are built, pass
+                        their automated tests and were checked on my Android phone: accounts and profiles, the gym
+                        map, lift logging and per-gym leaderboards, the feed and social side (follows, friends,
+                        blocks, posts, likes and comments), and moderation and notifications (reports, a slur and
+                        spam filter, a moderators' admin page with two-factor sign-in, bans, an audit log, and push
+                        notifications).</p>
+                    <p>This week was Phase 6, hardening and release. It started with a redesign (see Design
+                        Iteration below). To launch more safely, photo posts were removed and profile
+                        pictures switched off until uploads can be scanned. I also cleared the findings from the
+                        dependency, secret and code scanners, limited the admin page to approved IP addresses, wrote runbooks for an
+                        outage and a leaked secret, and drafted the privacy policy, terms and the store
+                        checklist.</p>
+                    <p><strong>Release on hold:</strong> the next step is the Google Play Store, but the developer
+                        account, a server and a domain all cost money, so I stopped before anything paid. For now
+                        the app runs on my phone as a development build. Still open: the store listing and
+                        deployment, a penetration test, Google sign-in in the app, and one leaderboard load test
+                        that came back slower than before. Lift videos and Premium (Phases 7 and 8) come after
+                        launch.</p>
+
+                    <ul class="project-status" aria-label="Status">
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Build plan, scaffold and Phase 0 foundations</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phases 1&ndash;3: accounts, gym map, lifts and
+                            leaderboards</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 4: feed and social</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 5: moderation and notifications</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
+                                class="visually-hidden">Done:</span> Phase 6, free work: redesign, security fixes,
+                            legal drafts</li>
+                        <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
+                                class="visually-hidden">Next:</span> Beta on Google Play (paused: store and server
+                            costs)</li>
+                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
+                                class="visually-hidden">To do:</span> Phases 7&ndash;8: lift videos and Premium</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="built-head">
+                <div class="project-text">
+                    <h2 id="built-head">How It Was Built</h2>
                     <p>This project is too big to keep in my head, or in an agent's, all at once, so it started with
                         scaffolding. First came a written build plan that covers the data model, features,
                         security and testing, and splits the work into nine phases (0 to 8). Next came a
                         <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
                         feature, no secrets in the repo), and a folder layout organized by feature.</p>
-                    <p>Phase 0 built the foundations: a Java Spring Boot API, PostgreSQL with PostGIS, and an Expo
-                        (React Native) app, with CI checks and a deploy script. Phase 1 added accounts and
-                        profiles. I wrote the security model before building them, and 313 backend tests cover
-                        token theft, brute force and access to other users' data.</p>
-                    <p><strong>Real-phone check:</strong> Phase 1 passed on my Android phone on 25 November, and
-                        Phases 2 and 3 passed on 27 November (the screenshots above). Since Phase 2 the app needs
-                        its own development build, because Expo Go can no longer open it. Google sign-in is still
-                        missing from the app: the server supports it, but the app needs Google OAuth client ids
-                        first.</p>
-                    <p>This week covered Phases 2 to 4. Phase 2 is the gym map: gyms imported from OpenStreetMap,
-                        search by name or address, and forms to suggest a missing gym or report a wrong one.
-                        Phase 3 is lifts and leaderboards: logging a lift with server-side checks (1 to 10 reps,
-                        20 lifts a day, a recent body weight), per-gym boards with filters for division, age group
-                        and weight class, a "Beat this" card, gym records, and lift stats on the profile. To test
-                        the boards at scale, I had Claude build a test database of 500 gyms, 100,000 lifters and
-                        1,000,000 lifts. With 8 clients at once on my PC, 95% of board requests return within
-                        34&nbsp;ms.</p>
-                    <p>Phase 4, the feed and social features, is built and passes its automated tests: follows and
-                        follow requests, friends, blocks, people search, record and photo posts, likes, comments,
-                        and Following, Friends and Nearby feeds. A test checks that a blocked user disappears from
-                        every endpoint. With 3 million follows and 502,000 posts in the test database, 95% of feed
-                        requests return within 68&nbsp;ms, well under the plan's 250&nbsp;ms target. Next it needs
-                        its own check on my phone.</p>
+                    <p>The stack is a Java Spring Boot API, PostgreSQL with PostGIS, and an Expo (React Native) app,
+                        with CI checks on every push and weekly security scans. I wrote the security model before building
+                        accounts, and 313 backend tests cover token theft, brute force and access to other users'
+                        data. Each phase ended with a check on my phone before the next one started. To test at
+                        scale, I had Claude build a test database of 100,000 lifters, 1,000,000 lifts and 3 million
+                        follows.</p>
+                </div>
+            </section>
 
-                    <ul class="project-status" aria-label="Status">
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Write the build plan and split it into phases</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Scaffold the repo and CLAUDE.md</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 0: backend, app, database and CI</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 1: accounts and profiles, checked on a
-                            real phone</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 2: gym map and search</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 3: lift logging and leaderboards</li>
-                        <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
-                                class="visually-hidden">Next:</span> Phase 4: feed and social is built; next is
-                            the phone check</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Phases 5&ndash;6: moderation, notifications
-                            and release</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Phases 7&ndash;8: lift videos and Premium</li>
-                    </ul>
+            <section class="project-block" aria-labelledby="design-head">
+                <div class="project-text">
+                    <h2 id="design-head">Design Iteration</h2>
+                    <p>After Phase 5 the app worked, but it felt clunky: you reached most screens through buttons
+                        on the map, and many showed their title twice. Instead of redesigning screen by screen in
+                        code, I had Claude Design make three prototype designs of the app first. I compared them,
+                        picked the one I liked best ("map first, plate colors"), and then had Claude Code build it into
+                        the real app.</p>
+                    <p>The chosen design puts the map on the home screen, adds bottom tabs with a round Log button
+                        in the middle, gives each lift the color of its competition weight plate (squat blue,
+                        bench yellow, deadlift red), and adds light and dark themes with a Theme setting. It
+                        needed no new packages, so it ran on the same development build. Testing it on my phone
+                        led to one more round of changes: boards now rank by the weight on the bar, overhead press
+                        was dropped, and first place gets its own card. The two carousels show the app before and
+                        after.</p>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="early-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="early-head">The Earlier Build</h2>
+                    <p>Before the redesign: the app at the Phase 3 phone check on 27 November.</p>
+
+                    <div class="shots" role="region" aria-roledescription="carousel"
+                        aria-label="LiftBoard earlier screenshots">
+                        <button class="shots-btn prev" type="button" aria-controls="early-track" disabled>
+                            <span aria-hidden="true">&lsaquo;</span><span class="visually-hidden">Previous
+                                screenshots</span></button>
+
+                        <ul class="shots-track" id="early-track" tabindex="0" aria-label="Earlier screenshots, scroll sideways">
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-map.jpg" width="540" height="1170" loading="lazy"
+                                        alt="The map home screen: gyms around University Place shown as numbered blue clusters, with a search bar, a Missing a gym? button and a Log a lift button.">
+                                    <figcaption>Gym map</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-gym.jpg" width="540" height="1170" loading="lazy"
+                                        alt="A gym tapped on the map: a panel for LA Fitness with its address, the squat record of 320 pounds, and Open gym and Log a lift buttons.">
+                                    <figcaption>Gym panel and record</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-board.jpg" width="540" height="1170" loading="lazy"
+                                        alt="A gym's squat board: board picker for squat, bench, deadlift, overhead press and total, a Beat this card saying you hold first place in your bracket, and two ranked lifters.">
+                                    <figcaption>Gym leaderboard</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-profile.jpg" width="540" height="1170" loading="lazy"
+                                        alt="A lifter's profile: avatar initial, username, division, body weight and profile visibility, a Log a lift button and best lifts.">
+                                    <figcaption>Profile</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-stats.jpg" width="540" height="1170" loading="lazy"
+                                        alt="Further down the profile: gym records at two gyms, a progress chart of estimated one-rep max per day, and recent lifts with a delete option.">
+                                    <figcaption>Records and progress</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-edit-profile.jpg" width="540" height="1170" loading="lazy"
+                                        alt="The edit profile form: display name, bio, height, body weight, date of birth and leaderboard division, with notes on which fields stay private.">
+                                    <figcaption>Edit profile</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-settings.jpg" width="540" height="1170" loading="lazy"
+                                        alt="Settings: units, who can see your lifts and posts, switches to hide your age group and weight class or leave the leaderboards, and buttons to download your data and log out.">
+                                    <figcaption>Settings and privacy</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+
+                        <button class="shots-btn next" type="button" aria-controls="early-track">
+                            <span aria-hidden="true">&rsaquo;</span><span class="visually-hidden">Next
+                                screenshots</span></button>
+
+                        <p class="shots-count" aria-hidden="true"></p>
+                        <p class="shots-status visually-hidden" aria-live="polite"></p>
+                    </div>
                 </div>
             </section>
         </div>

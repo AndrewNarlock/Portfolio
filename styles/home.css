@@ -402,8 +402,7 @@
 }
 
 /* Drawn card images on a green grid: card 04 (an open source pull request) is
-   a git graph, card 05 (LiftBoard) is a gym leaderboard with a ping on the
-   bar that is still climbing */
+   a git graph with a ping where the branch starts */
 .card-img--placeholder {
     position: relative;
     background-color: #06100a;
@@ -424,8 +423,7 @@
     color: var(--text-soft);
 }
 
-.git-graph,
-.lb-graph {
+.git-graph {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -476,27 +474,6 @@
 
 .git-ping--late {
     animation-delay: 1.2s;
-}
-
-.lb-bar {
-    fill: var(--green);
-}
-
-.lb-bar--2 {
-    fill-opacity: 0.7;
-}
-
-.lb-bar--3 {
-    fill-opacity: 0.45;
-}
-
-.lb-bar--you {
-    fill: none;
-    stroke: var(--green);
-    stroke-width: 2;
-    stroke-dasharray: 5 6;
-    opacity: 0.75;
-    animation: march 1.2s linear infinite;
 }
 
 @keyframes march {

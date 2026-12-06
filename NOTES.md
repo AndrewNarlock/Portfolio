@@ -468,3 +468,67 @@ real phone goes."
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 14 — 2026-12-06 — Artifact 5: ready for beta, a second carousel and a card thumbnail
+
+**Tool:** Claude
+
+**What I asked:**
+LiftBoard is mostly finished. The next step would be the Play Store, but it costs too much, so I am
+not doing it for now. Update the Artifact 5 page to show the project is mostly complete and ready for
+a beta release, make another carousel from my new screenshots (the `mobileupdate` folder), and use
+one of them as the thumbnail for the Artifact 5 card.
+
+**What changed:**
+- `views/artifact-5.html` now reads "Artifact 05 · Ready for beta". The sections are:
+  - **The Idea**, updated for the current app: squat, bench, deadlift and total boards (overhead
+    press was dropped), division filters, the feed and "passed you" notifications.
+  - **The Beta Build**, a new carousel of all 14 screenshots from 4 December: the map in both
+    themes, the squat, deadlift and total boards, "Beat this", logging a lift, the feed, a post with
+    comments, the inbox, the profile in both themes, people search and settings. Each has alt text
+    describing the screen.
+  - **Where It Stands**: Phases 0 to 5 done and checked on my phone; this week's Phase 6 work (the
+    redesign, ranking by weight, photo posts removed, scanner findings cleared, the admin page
+    limited to approved IP addresses, runbooks, legal and store drafts); and the release paused
+    before anything paid (Play developer account, server, domain). Still open: store listing and
+    deployment, a penetration test, Google sign-in in the app, and one slower leaderboard load test.
+    The checklist ends with the Play beta as "next (paused)" and Phases 7–8 as to do.
+  - **How It Was Built**: the scaffolding paragraph, the stack, the security model and 313 tests,
+    a phone check at the end of each phase, and the large test database. This replaces last week's
+    phase-by-phase paragraphs.
+  - **The Earlier Build**: last week's seven screenshots, kept for comparison.
+- The carousels now have their own track ids (`beta-track`, `early-track`).
+  `scripts/screenshot-carousel.js` already handled more than one carousel on a page. Screenshots
+  after the first few load lazily.
+- The 14 screenshots were resized from 1080×2340 to 540×1170 (about 800 KB in all) and saved as
+  `assets/img/liftboard-beta-*.jpg`.
+- Card 05 on the home page shows a real image now: `assets/img/liftboard-card.jpg`, a crop of the
+  blue first-place card from the squat board screenshot. The text says the app is mostly complete,
+  checked on my phone and ready for a beta. The button is a plain **View Project**, with no
+  in-progress dot. There is still no repo link, because the repo is private.
+- The card's drawn leaderboard SVG is gone, along with its `.lb-*` rules in `home.css`.
+  `.card-btn--progress` (the yellow dot) is no longer used by any card. It is left in place in case a
+  later card needs it.
+- `home.css` changed, so every stylesheet link went from `?v=4` to `?v=5`. The README Projects
+  table and `?v=` example were updated to match.
+- The facts come from the liftboard commit messages, `CLAUDE.md`, `README.md` and
+  `docs/store-checklist.md`.
+
+**Follow-up: the design iteration:**
+I asked for the page to cover the design round: Claude Design made prototype designs, I picked one,
+and Claude Code built it.
+- A new **Design Iteration** block sits just before "The Earlier Build", so the two carousels read as
+  before and after. It covers why the old app felt clunky (screens reached through map buttons,
+  titles shown twice), the three prototypes from Claude Design, the design I picked ("map first, plate
+  colors"), what Claude Code built (map home screen, bottom tabs with a round Log button, plate
+  colors, light and dark themes), and the round of board changes that came from testing it on my
+  phone.
+- "Where It Stands" now points to that block instead of repeating the redesign details.
+- The liftboard repo records the chosen design (ADR 0019 and `CLAUDE.md`), but not how many
+  prototypes there were. Claude Design made three, in a separate chat in the Claude desktop app, so
+  the page says three.
+
+**Where the AI misread me / what I adjusted:**
+- I forgot to mention the design iteration in my first request, so it was added in a follow-up.

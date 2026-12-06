@@ -24,8 +24,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles/base.css?v=4">
-    <link rel="stylesheet" href="styles/home.css?v=4">
+    <link rel="stylesheet" href="styles/base.css?v=5">
+    <link rel="stylesheet" href="styles/home.css?v=5">
 </head>
 
 <body>
@@ -223,39 +223,16 @@
 
                     <!-- ===== ARTIFACT 5 ===== -->
                     <li class="card">
-                        <div class="card-img card-img--placeholder" aria-hidden="true">
-                            <span class="placeholder-num">05</span>
-                            <!-- A gym leaderboard: three ranked lifts, and a dashed "you" bar still
-                                 climbing, with a ping where it will grow from. As on card 04, the
-                                 fill/stroke attributes are a fallback that home.css overrides. -->
-                            <svg class="lb-graph" viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet">
-                                <text class="git-label" x="284" y="24" text-anchor="end" fill="#8ea398">gym
-                                    board</text>
-                                <text class="git-label" x="24" y="54" fill="#8ea398">#1</text>
-                                <text class="git-label" x="24" y="84" fill="#8ea398">#2</text>
-                                <text class="git-label" x="24" y="114" fill="#8ea398">#3</text>
-                                <text class="git-label" x="24" y="144" fill="#8ea398">you</text>
-                                <rect class="lb-bar" x="64" y="44" width="212" height="12" rx="2" fill="#00ff66" />
-                                <rect class="lb-bar lb-bar--2" x="64" y="74" width="176" height="12" rx="2"
-                                    fill="#00ff66" fill-opacity="0.7" />
-                                <rect class="lb-bar lb-bar--3" x="64" y="104" width="140" height="12" rx="2"
-                                    fill="#00ff66" fill-opacity="0.45" />
-                                <rect class="lb-bar--you" x="64" y="134" width="84" height="12" rx="2" fill="none"
-                                    stroke="#00ff66" stroke-width="2" stroke-dasharray="5 6" />
-                                <circle class="git-ping" cx="148" cy="140" r="6" fill="none" stroke="#00ff66" />
-                                <circle class="git-ping git-ping--late" cx="148" cy="140" r="6" fill="none"
-                                    stroke="#00ff66" />
-                            </svg>
-                        </div>
+                        <!-- The first-place card from the app's squat board (cropped from a phone screenshot) -->
+                        <img class="card-img" src="assets/img/liftboard-card.jpg" alt="" width="900" height="529">
                         <div class="card-body">
                             <p class="card-label">Artifact 05</p>
                             <h3 class="card-title">LiftBoard</h3>
                             <p class="card-text">My moonshot: a mobile app where lifters log lifts at real gyms
-                                and compete on each gym's leaderboard. Phone check: accounts, the gym map and
-                                leaderboards all passed on my Android phone. The social feed is built and is the
-                                next to check.</p>
+                                and compete on each gym's leaderboard. Mostly complete, checked on my Android phone,
+                                and ready for a beta release.</p>
                         </div>
-                        <a href="views/artifact-5.html" class="card-btn card-btn--progress">View Progress <span
+                        <a href="views/artifact-5.html" class="card-btn">View Project <span
                                 aria-hidden="true">&rarr;</span><span class="visually-hidden">: LiftBoard</span></a>
                     </li>
                 </ul>
