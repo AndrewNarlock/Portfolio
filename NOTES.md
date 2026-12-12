@@ -600,3 +600,35 @@ liftboard repo, which I have now made public.
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 17 — 2026-12-12 — Extra 01: Real Map Game
+
+**Tool:** Claude
+
+**What I asked:**
+Add a card for my Real Map Game (the Unity project in `Desktop\RealMapGame`, which builds the whole map
+from lidar) as the first extra artifact, with a page that says I have fun driving around and exploring
+it, and that the data it takes limits the map's size although I would like to make it huge. Put my
+screenshots (`assets/img/realmapgameshots/`) on the page in a carousel. I first asked for a second
+carousel on the home page for extras, then changed that to one more card in the projects carousel.
+
+**What changed:**
+- `index.html`: a sixth card, **Extra 01 · Real Map Game**, after card 05. Its thumbnail
+  (`assets/img/realmapgame-card.jpg`) is cropped from the Narrows Bridge screenshot, without the
+  Unity editor bar and the on-screen help. No GitHub link, since the game folder is not a git repo.
+  `real-map-game` added to the `ls projects/` line in the About terminal.
+- New page `views/extra-1.html`: What It Is, a Screenshots carousel (all seven shots), How the Map Is
+  Built (OpenStreetMap, lidar ground heights, lane paint read from lidar brightness, 512 m chunks
+  streamed around the player), and The Size Problem. The figures come from the game folder: about
+  10 by 12 miles (the box in `MapArea.cs`), 1,254 chunks and 1.2 GB baked, a 367 MB Washington map
+  download, about 1.5 GB of memory per lidar tile read (`Tools/ReadLidar.py`).
+- `styles/project.css`: a `.shots--wide` variant that shows one landscape screenshot at a time,
+  since the existing carousel is sized for three phone screens. The counter script needed no change.
+- Every page's Projects menu has an **Extra 01 · Real Map Game** link.
+- Stylesheet links raised from `?v=5` to `?v=6` on all seven pages. `README.md` lists the extra and
+  says to raise the number on the `views/extra-*.html` pages too.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.

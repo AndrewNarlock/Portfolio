@@ -280,6 +280,17 @@
     color: var(--text-soft);
 }
 
+/* Landscape screenshots (a PC game): one wide shot at a time on every screen size.
+   The two-class selector outranks the .shot widths in the media queries below. */
+.shots--wide .shot {
+    flex-basis: 100%;
+    scroll-snap-align: center;
+}
+
+.shots--wide .shot img {
+    border-radius: 12px;
+}
+
 .shots-btn {
     align-self: center;
     display: flex;

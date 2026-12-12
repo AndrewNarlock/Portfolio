@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Extra 01: Real Map Game | Andrew Narlock</title>
+    <meta name="description"
+        content="Extra 01: Real Map Game, a Unity driving game set in a real piece of Tacoma, Washington, built from OpenStreetMap data and Pierce County lidar.">
+    <meta name="theme-color" content="#030504">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css?v=6">
+    <link rel="stylesheet" href="../styles/project.css?v=6">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="site-nav">
+        <nav class="nav-container" aria-label="Main">
+            <a href="../index.html" class="logo" aria-label="Andrew Narlock, home">
+                <span class="logo-prompt" aria-hidden="true">&gt;</span>
+                <span class="logo-text">andrew narlock</span>
+                <span class="logo-cursor" aria-hidden="true"></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="menu-bars" aria-hidden="true"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+
+            <ul class="links" id="nav-links">
+                <li><a href="../index.html" class="nav-item">Home</a></li>
+                <li class="dropdown">
+                    <button class="nav-item dropdown-toggle" type="button" aria-expanded="false"
+                        aria-controls="projects-menu">Projects <span aria-hidden="true">&#9662;</span></button>
+                    <ul class="item-container" id="projects-menu">
+                        <!-- Add a link here each time an artifact gets a page -->
+                        <li><a href="./artifact-1.html" class="item-text">01 &middot; Portfolio Website</a></li>
+                        <li><a href="./artifact-2.html" class="item-text">02 &middot; Infection</a></li>
+                        <li><a href="./artifact-3.html" class="item-text">03 &middot; Deadline Widget</a></li>
+                        <li><a href="./artifact-4.html" class="item-text">04 &middot; Open Source Contribution</a></li>
+                        <li><a href="./artifact-5.html" class="item-text">05 &middot; LiftBoard</a></li>
+                        <li><a href="./extra-1.html" class="item-text" aria-current="page">Extra 01 &middot; Real Map
+                                Game</a></li>
+                        <li><a href="../index.html#projects" class="item-text">All projects</a></li>
+                    </ul>
+                </li>
+                <li><a href="../index.html#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== PROJECT CONTENT ===================== -->
+    <main id="main" class="project">
+        <div class="project-title-wrap">
+            <p class="project-label">Extra 01 &middot; Side project</p>
+            <h1 class="project-title">Real Map Game</h1>
+            <p class="project-summary">A driving game set in a real piece of Tacoma, Washington, built from map
+                data and lidar scans of the ground.</p>
+        </div>
+
+        <div class="project-content-container">
+
+            <section class="project-block" aria-labelledby="about-head">
+                <div class="project-text">
+                    <h2 id="about-head">What It Is</h2>
+                    <p>Real Map Game is a Unity game where the whole map is a real place. Instead of building a
+                        world by hand, the game builds it from data: roads, buildings and places come from
+                        OpenStreetMap, and the shape of the ground, the lane lines and the parking lots come from
+                        lidar, the laser scans the county flies over the area.</p>
+                    <p>You start on foot and can walk up to the car and press E to drive. The map runs from the
+                        Narrows Bridge and Fox Island east to downtown Tacoma and the Tacoma Dome, and south
+                        through University Place, Lakewood and Parkland. I have a lot of fun just driving around
+                        and exploring it: crossing the Narrows at full speed, finding the freeway interchanges,
+                        and pulling into places I know in real life to see how close they came out.</p>
+                </div>
+            </section>
+
+            <!-- Screenshot carousel. .shots--wide (styles/project.css) shows one landscape shot at a time;
+                 scripts/screenshot-carousel.js adds the arrow buttons and the counter. To add a screenshot,
+                 copy one <li class="shot">. -->
+            <section class="project-block" aria-labelledby="shots-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="shots-head">Screenshots</h2>
+                    <p>Places around Tacoma in the game, taken in the Unity editor.</p>
+
+                    <div class="shots shots--wide" role="region" aria-roledescription="carousel"
+                        aria-label="Real Map Game screenshots">
+                        <button class="shots-btn prev" type="button" aria-controls="game-track" disabled>
+                            <span aria-hidden="true">&lsaquo;</span><span class="visually-hidden">Previous
+                                screenshot</span></button>
+
+                        <ul class="shots-track" id="game-track" tabindex="0" aria-label="Game screenshots, scroll sideways">
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/posingInFrontOfNarrows.PNG" width="1254"
+                                        height="677"
+                                        alt="The player character, an orange capsule, standing next to a red car on a wide highway, with the Narrows Bridge towers ahead and houses on a grassy hill to the right. A prompt reads Press E to drive.">
+                                    <figcaption>On foot by the Narrows Bridge</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/driving118mphOnNarrowsBridge.png" width="1268"
+                                        height="677" loading="lazy"
+                                        alt="The red car driving across the Narrows Bridge between its suspension cables, with the second bridge alongside, water below and forested shores on both sides. The speedometer reads 118 mph in sixth gear.">
+                                    <figcaption>118 mph across the Narrows</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/crazyInterchangeAccuracy.PNG" width="1256"
+                                        height="666" loading="lazy"
+                                        alt="The car on a freeway ramp in a large interchange, with several raised ramps on concrete pillars crossing over and beside it, built from the real road layout.">
+                                    <figcaption>A freeway interchange, ramps and all</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/tacomaMall.PNG" width="1258" height="662"
+                                        loading="lazy"
+                                        alt="The car on a road beside the Tacoma Mall, a long low building behind a huge parking lot with painted stall lines, trees along the edge and a Firestone store at the corner.">
+                                    <figcaption>Tacoma Mall</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/mallChicFilA.PNG" width="1261" height="660"
+                                        loading="lazy"
+                                        alt="The player and the car in a parking lot in front of a Chick-fil-A with its name on the building, surrounded by tall evergreen trees, with crosswalk stripes in the lot.">
+                                    <figcaption>The Chick-fil-A by the mall</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/uwt.PNG" width="1260" height="666"
+                                        loading="lazy"
+                                        alt="An intersection with working traffic lights near the University of Washington Tacoma, with brick campus buildings on the hillside behind, trees, crosswalks and the car in the foreground.">
+                                    <figcaption>UW Tacoma</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/realmapgameshots/wallmartparkinglotwithtrees.PNG" width="1264"
+                                        height="678" loading="lazy"
+                                        alt="A big store parking lot with rows of painted stall lines and trees planted between the rows, with the car parked in the middle and the store building at the far end.">
+                                    <figcaption>A Walmart parking lot, rows and all</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+
+                        <button class="shots-btn next" type="button" aria-controls="game-track">
+                            <span aria-hidden="true">&rsaquo;</span><span class="visually-hidden">Next
+                                screenshot</span></button>
+
+                        <p class="shots-count" aria-hidden="true"></p>
+                        <p class="shots-status visually-hidden" aria-live="polite"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="built-head">
+                <div class="project-text">
+                    <h2 id="built-head">How the Map Is Built</h2>
+                    <p>The game is written in C# in Unity 6. Building the world happens ahead of time, in a step
+                        I call the bake:</p>
+                    <ul class="project-status" aria-label="Steps of the bake">
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[1]</span> Map data: the
+                            OpenStreetMap download for all of Washington is cut down to the game's area, giving
+                            every road, bridge, building and named place.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[2]</span> Ground: the
+                            Pierce County lidar gives the real height of the ground, so hills, bluffs and the
+                            shoreline are where they are in real life.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[3]</span> Paint: painted
+                            lines reflect the laser much more than asphalt does, so a Python script reads the lidar
+                            for how many lanes each road has, where its pavement really ends, the parking stall
+                            lines, the parking lots and the light poles.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[4]</span> Chunks: the
+                            finished world is cut into squares 512 meters on a side and saved to files.</li>
+                    </ul>
+                    <p>When you play, the game loads the chunks around you as you drive and drops the ones you
+                        have left behind. The nine squares closest to you are loaded in full; the ring past that
+                        is scenery only, and fog hides everything farther out.</p>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="size-head">
+                <div class="project-text">
+                    <h2 id="size-head">The Size Problem</h2>
+                    <p>The catch is data. The map right now is about 10 by 12 miles, and even that takes a lot:
+                        the baked world is 1,254 chunks and about 1.2 GB on disk, the Washington map download is
+                        367 MB, and the lidar is bigger still, with each lidar tile needing about 1.5 GB of memory
+                        just to read. Every square mile I add means more lidar to download, more time to bake and
+                        a bigger game.</p>
+                    <p>So for now the map stops at the edge of the lidar I have. I would like to make it huge, and
+                        the code is set up for it: the map's
+                        edges are four numbers, so a bigger map means downloading lidar for the bigger box and
+                        baking again. The work left is making the data smaller, so a much bigger world still fits
+                        on a normal computer.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Designed by Andrew Narlock</p>
+    </footer>
+
+    <script src="../scripts/navigation.js" defer></script>
+    <script src="../scripts/screenshot-carousel.js" defer></script>
+</body>
+
+</html>
