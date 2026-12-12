@@ -577,3 +577,26 @@ is not published or hosted yet but will be at some point.
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 16 — 2026-12-12 — Artifact 5 reflection and the public repo
+
+**Tool:** Claude
+
+**What I asked:**
+Add a short Reflection section at the top of the Artifact 5 page with text I wrote, and link the
+liftboard repo, which I have now made public.
+
+**What changed:**
+- `views/artifact-5.html` opens with a **Reflection** block (before "The Finished App") holding my
+  paragraph as written. The only edit: "ai" became "AI" to match "AI tools" earlier in the paragraph.
+  It ends with a link to the code on GitHub (`github.com/AndrewNarlock/liftboard`). The link was
+  checked: it answers 200 to a visitor who is not signed in.
+- Card 05 on the home page gained a **GitHub** link under **View Project**, the same layout as
+  cards 01–04. Entry 11 left this for when the repo went public.
+- `README.md`: the LiftBoard row links the repo instead of saying it is private.
+- No stylesheet changed, so the `?v=5` links stay.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
