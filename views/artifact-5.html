@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Artifact 05: LiftBoard | Andrew Narlock</title>
     <meta name="description"
-        content="Artifact 05 for TCSS 490: LiftBoard, a mobile app where lifters log lifts at real gyms and compete for a spot on each gym's leaderboard. Mostly complete and ready for a beta release.">
+        content="Artifact 05 for TCSS 490, final: LiftBoard, a mobile app where lifters log lifts at real gyms and compete for a spot on each gym's leaderboard, with levels, achievements and a workout tracker.">
     <meta name="theme-color" content="#030504">
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +59,7 @@
     <!-- ===================== PROJECT CONTENT ===================== -->
     <main id="main" class="project">
         <div class="project-title-wrap">
-            <p class="project-label">Artifact 05 &middot; Ready for beta</p>
+            <p class="project-label">Artifact 05 &middot; Final</p>
             <h1 class="project-title">LiftBoard</h1>
             <p class="project-summary">A mobile app where lifters log their lifts at real gyms and compete for a
                 spot on each gym's leaderboard.</p>
@@ -67,14 +67,29 @@
 
         <div class="project-content-container">
 
-            <section class="project-block" aria-labelledby="idea-head">
+            <section class="project-block" aria-labelledby="app-head">
                 <div class="project-text">
-                    <h2 id="idea-head">The Idea</h2>
-                    <p>In LiftBoard, you open a map of nearby gyms, tap one, and see its record boards for squat,
-                        bench press, deadlift and the total of all three, with filters for division, age group and
-                        weight class. Log a lift at that gym and you can watch your rank move. Followers see your
-                        records in their feed, and you get a notification when someone passes you on a board.
-                        LiftBoard is a working name.</p>
+                    <h2 id="app-head">The Finished App</h2>
+                    <p>LiftBoard is finished. You open a map of nearby gyms, tap one, and see its record boards for
+                        squat, bench press, deadlift and the total of all three, with filters for division, age
+                        group and weight class. Log a lift at that gym and you can watch your rank move, and you get
+                        a notification when someone passes you.</p>
+                    <p>Around that core is everything a social app needs to launch: accounts and profiles with
+                        privacy settings, follows, friends and blocks, a feed of record and
+                        text posts with likes and comments, reports and a moderators' admin page, push
+                        notifications, and light and dark themes.</p>
+                    <p>The final round added three features to keep people coming back:</p>
+                    <ul class="project-status" aria-label="Final features">
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> Levels and XP:
+                            logging lifts, posting and following earn XP, with levels up to 999.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> Achievements:
+                            more than 50 badges for getting started, showing up and strength, with three of them
+                            shown on your profile.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> A private
+                            workout tracker: routines you can reuse, workouts logged set by set, and a month
+                            calendar.</li>
+                    </ul>
+                    <p>It is not on the Play Store yet; see Publishing and Hosting at the end of this page.</p>
                 </div>
             </section>
 
@@ -82,11 +97,129 @@
                  trackpads and the keyboard even without JavaScript; scripts/screenshot-carousel.js adds the
                  arrow buttons and the counter to every .shots block. To add a screenshot, copy one
                  <li class="shot">. Each track needs its own id for the buttons' aria-controls. -->
+            <section class="project-block" aria-labelledby="final-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="final-head">The Final Features</h2>
+                    <p>Levels, achievements and the workout tracker on my Android phone, 12 December.</p>
+
+                    <div class="shots" role="region" aria-roledescription="carousel"
+                        aria-label="LiftBoard final feature screenshots">
+                        <button class="shots-btn prev" type="button" aria-controls="final-track" disabled>
+                            <span aria-hidden="true">&lsaquo;</span><span class="visually-hidden">Previous
+                                screenshots</span></button>
+
+                        <ul class="shots-track" id="final-track" tabindex="0" aria-label="Final feature screenshots, scroll sideways">
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-profile-level.jpg" width="540" height="1170"
+                                        alt="Your profile: a Level 25 tag next to the name, follow counts, a Tracker button, three showcase badges (Number One, Squat: 4 Plates and Deadlift: 5 Plates), a link to all 27 achievements, and record cards.">
+                                    <figcaption>Profile, level and badges</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-achievements.jpg" width="540" height="1170"
+                                        alt="The achievements page: Level 25 with 27 of 53 badges earned and an XP bar at 1,251 of 1,657 XP to level 26, then badges for getting started and showing up, with progress such as 13 of 50 on the ones not yet earned.">
+                                    <figcaption>Achievements and XP</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-strength-badges.jpg" width="540" height="1170"
+                                        alt="Strength badges in plate colors for bench, squat and deadlift, from 1 plate upward, getting flashier with each tier, with progress on locked ones such as 405 lb of 485 lb.">
+                                    <figcaption>Strength badges</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-routines.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="Routines: 1 of 4 routines, a Push routine with Bench Press and a Start button, a New routine button, and the tab bar showing Routines and Calendar in place of Map and Feed.">
+                                    <figcaption>Routines</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-new-routine.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The new routine form: a routine named Push with Bench Press for three sets of 8 reps, and Add set, Add exercise and Save routine buttons.">
+                                    <figcaption>New routine</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-log-workout.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="Logging the Push routine for today, December 12: three sets of 100 pounds for 8 reps, and a Finish and save button.">
+                                    <figcaption>Log a workout</figcaption>
+                                </figure>
+                            </li>
+                            <li class="shot">
+                                <figure>
+                                    <img src="../assets/img/liftboard-final-calendar.jpg" width="540" height="1170"
+                                        loading="lazy"
+                                        alt="The workout calendar for December 2026 with today marked, and a note saying 1 workout this month.">
+                                    <figcaption>Workout calendar</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+
+                        <button class="shots-btn next" type="button" aria-controls="final-track">
+                            <span aria-hidden="true">&rsaquo;</span><span class="visually-hidden">Next
+                                screenshots</span></button>
+
+                        <p class="shots-count" aria-hidden="true"></p>
+                        <p class="shots-status visually-hidden" aria-live="polite"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="built-head">
+                <div class="project-text">
+                    <h2 id="built-head">How It Was Built</h2>
+                    <p>This project is too big to keep in my head, or in an agent's, all at once, so it started with
+                        scaffolding. First came a written build plan that covers the data model, features,
+                        security and testing, and splits the work into nine phases (0 to 8). Next came a
+                        <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
+                        feature, no secrets in the repo), and a folder layout organized by feature.</p>
+                    <p>Claude Code then built the app one phase at a time: the foundations, accounts, the gym map,
+                        lifts and leaderboards, the feed, moderation and notifications, and finally hardening for
+                        release. The stack is a Java Spring Boot API, PostgreSQL with PostGIS, and an Expo (React
+                        Native) app, with CI checks on every push and weekly security scans. Every feature shipped
+                        with its tests. I wrote the security model before building accounts, and 313 backend tests
+                        cover token theft, brute force and access to other users' data. A test database of 100,000
+                        lifters, 1,000,000 lifts and 3 million follows showed that boards and the feed stay
+                        fast.</p>
+                    <p>Each phase ended with a check on my phone, and those checks changed the plan more than once.
+                        Boards switched to ranking by the weight on the bar, overhead press was dropped, and photo
+                        posts were removed until uploads can be scanned. The final features went through the same
+                        loop: I approved the badge list and the XP rules before Claude Code built them, then tried
+                        them on my phone before they were committed.</p>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="design-head">
+                <div class="project-text">
+                    <h2 id="design-head">How It Was Designed</h2>
+                    <p>After Phase 5 the app worked, but it felt clunky: you reached most screens through buttons
+                        on the map, and many showed their title twice. Instead of redesigning screen by screen in
+                        code, I had Claude Design make three prototype designs of the app first. I compared them,
+                        picked the one I liked best ("map first, plate colors"), and then had Claude Code build it
+                        into the real app.</p>
+                    <p>The chosen design puts the map on the home screen, adds bottom tabs with a round Log button
+                        in the middle, gives each lift the color of its competition weight plate (squat blue,
+                        bench yellow, deadlift red), and adds light and dark themes with a Theme setting. The
+                        final features kept that look: strength badges use the plate colors and get flashier with
+                        each tier, from a plain bronze circle to a platinum badge with a halo and a shimmer. The
+                        two carousels below show the app after and before the redesign.</p>
+                </div>
+            </section>
+
             <section class="project-block" aria-labelledby="beta-head">
                 <div class="project-text project-text--wide">
                     <h2 id="beta-head">The Beta Build</h2>
-                    <p>Screenshots from my Android phone on 4 December, after the redesign, in the dark and
-                        light themes.</p>
+                    <p>After the redesign: the core app on my Android phone on 4 December, in the dark and light
+                        themes.</p>
 
                     <div class="shots" role="region" aria-roledescription="carousel"
                         aria-label="LiftBoard beta screenshots">
@@ -217,86 +350,6 @@
                 </div>
             </section>
 
-            <!-- Status. Swap this block for a Reflection (and a store link) once the artifact is finished. -->
-            <section class="project-block" aria-labelledby="status-head">
-                <div class="project-text">
-                    <h2 id="status-head">Where It Stands</h2>
-                    <p>LiftBoard is mostly complete and ready for a beta release. Phases 0 to 5 are built, pass
-                        their automated tests and were checked on my Android phone: accounts and profiles, the gym
-                        map, lift logging and per-gym leaderboards, the feed and social side (follows, friends,
-                        blocks, posts, likes and comments), and moderation and notifications (reports, a slur and
-                        spam filter, a moderators' admin page with two-factor sign-in, bans, an audit log, and push
-                        notifications).</p>
-                    <p>This week was Phase 6, hardening and release. It started with a redesign (see Design
-                        Iteration below). To launch more safely, photo posts were removed and profile
-                        pictures switched off until uploads can be scanned. I also cleared the findings from the
-                        dependency, secret and code scanners, limited the admin page to approved IP addresses, wrote runbooks for an
-                        outage and a leaked secret, and drafted the privacy policy, terms and the store
-                        checklist.</p>
-                    <p><strong>Release on hold:</strong> the next step is the Google Play Store, but the developer
-                        account, a server and a domain all cost money, so I stopped before anything paid. For now
-                        the app runs on my phone as a development build. Still open: the store listing and
-                        deployment, a penetration test, Google sign-in in the app, and one leaderboard load test
-                        that came back slower than before. Lift videos and Premium (Phases 7 and 8) come after
-                        launch.</p>
-
-                    <ul class="project-status" aria-label="Status">
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Build plan, scaffold and Phase 0 foundations</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phases 1&ndash;3: accounts, gym map, lifts and
-                            leaderboards</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 4: feed and social</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 5: moderation and notifications</li>
-                        <li class="is-done"><span class="status-mark" aria-hidden="true">[x]</span><span
-                                class="visually-hidden">Done:</span> Phase 6, free work: redesign, security fixes,
-                            legal drafts</li>
-                        <li class="is-next"><span class="status-mark" aria-hidden="true">[&gt;]</span><span
-                                class="visually-hidden">Next:</span> Beta on Google Play (paused: store and server
-                            costs)</li>
-                        <li class="is-todo"><span class="status-mark" aria-hidden="true">[ ]</span><span
-                                class="visually-hidden">To do:</span> Phases 7&ndash;8: lift videos and Premium</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section class="project-block" aria-labelledby="built-head">
-                <div class="project-text">
-                    <h2 id="built-head">How It Was Built</h2>
-                    <p>This project is too big to keep in my head, or in an agent's, all at once, so it started with
-                        scaffolding. First came a written build plan that covers the data model, features,
-                        security and testing, and splits the work into nine phases (0 to 8). Next came a
-                        <code>CLAUDE.md</code> with the working agreements (one phase at a time, tests with every
-                        feature, no secrets in the repo), and a folder layout organized by feature.</p>
-                    <p>The stack is a Java Spring Boot API, PostgreSQL with PostGIS, and an Expo (React Native) app,
-                        with CI checks on every push and weekly security scans. I wrote the security model before building
-                        accounts, and 313 backend tests cover token theft, brute force and access to other users'
-                        data. Each phase ended with a check on my phone before the next one started. To test at
-                        scale, I had Claude build a test database of 100,000 lifters, 1,000,000 lifts and 3 million
-                        follows.</p>
-                </div>
-            </section>
-
-            <section class="project-block" aria-labelledby="design-head">
-                <div class="project-text">
-                    <h2 id="design-head">Design Iteration</h2>
-                    <p>After Phase 5 the app worked, but it felt clunky: you reached most screens through buttons
-                        on the map, and many showed their title twice. Instead of redesigning screen by screen in
-                        code, I had Claude Design make three prototype designs of the app first. I compared them,
-                        picked the one I liked best ("map first, plate colors"), and then had Claude Code build it into
-                        the real app.</p>
-                    <p>The chosen design puts the map on the home screen, adds bottom tabs with a round Log button
-                        in the middle, gives each lift the color of its competition weight plate (squat blue,
-                        bench yellow, deadlift red), and adds light and dark themes with a Theme setting. It
-                        needed no new packages, so it ran on the same development build. Testing it on my phone
-                        led to one more round of changes: boards now rank by the weight on the bar, overhead press
-                        was dropped, and first place gets its own card. The two carousels show the app before and
-                        after.</p>
-                </div>
-            </section>
-
             <section class="project-block" aria-labelledby="early-head">
                 <div class="project-text project-text--wide">
                     <h2 id="early-head">The Earlier Build</h2>
@@ -367,6 +420,20 @@
                         <p class="shots-count" aria-hidden="true"></p>
                         <p class="shots-status visually-hidden" aria-live="polite"></p>
                     </div>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="publish-head">
+                <div class="project-text">
+                    <h2 id="publish-head">Publishing and Hosting</h2>
+                    <p>LiftBoard is not published or hosted yet. Putting it on the Google Play Store needs a paid
+                        developer account, and running it for real users needs a server and a domain, which also
+                        cost money. I stopped before anything paid, so for now the app runs on my phone as a
+                        development build.</p>
+                    <p>The free parts of the launch are ready: draft privacy policy and terms, a store checklist
+                        with the data-safety answers, and a support address wired into the app. LiftBoard will be
+                        published and hosted at some point, once I can cover those costs. Lift videos and Premium
+                        (Phases 7 and 8) will come after that launch.</p>
                 </div>
             </section>
         </div>

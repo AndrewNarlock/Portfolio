@@ -532,3 +532,48 @@ and Claude Code built it.
 
 **Where the AI misread me / what I adjusted:**
 - I forgot to mention the design iteration in my first request, so it was added in a follow-up.
+
+---
+
+## Entry 15 — 2026-12-12 — Artifact 5 final page: LiftBoard is finished
+
+**Tool:** Claude
+
+**What I asked:**
+This is the last update to Artifact 5. The app is finished, and we added extra features:
+achievements, levels and a routine tracker. Put my new screenshots in a carousel. The page should
+summarize the final artifact and the process of how it was built and designed, and mention that it
+is not published or hosted yet but will be at some point.
+
+**What changed:**
+- `views/artifact-5.html` now reads "Artifact 05 · Final". The sections, in order:
+  - **The Finished App**: what the app does, what surrounds the core (profiles and privacy, the
+    social side, moderation, notifications, themes), and the three final features: levels and XP
+    (up to level 999), more than 50 achievement badges with three shown on your profile, and a
+    private workout tracker (routines, workouts logged set by set, a month calendar).
+  - **The Final Features**: a new carousel of the 7 screenshots from 12 December (profile with
+    level and badges, achievements and XP, strength badges, routines, a new routine, logging a
+    workout, the calendar), resized to 540×1170 as `assets/img/liftboard-final-*.jpg`.
+  - **How It Was Built**: the scaffolding, Claude Code building one phase at a time, the stack,
+    tests and the large test database, and how phone checks changed the plan. The final features
+    followed the same loop: I approved the badge list and XP rules first, then tried them on my
+    phone.
+  - **How It Was Designed**: the three Claude Design prototypes and the chosen design, plus how the
+    badges carry the plate colors and get flashier with each tier.
+  - **The Beta Build** and **The Earlier Build**: the two earlier carousels, now introduced as
+    after and before the redesign.
+  - **Publishing and Hosting**: not published or hosted yet, because the Play developer account,
+    a server and a domain cost money. The free launch work is done (legal drafts, store
+    checklist, support address). It will be published and hosted at some point, with lift videos
+    and Premium after that.
+- The "Where It Stands" block and its checklist are gone. The three final features reuse the
+  `.project-status` list style with a `[+]` mark.
+- Card 05 on the home page now says the app is finished, with levels, achievements and a workout
+  tracker, and that the store release is to come. Its thumbnail is unchanged.
+- `README.md` Projects table status updated. No stylesheet changed, so the `?v=5` links stay.
+- The app shows 53 badges you can earn now. The server defines 59, and the rest are Premium badges
+  switched off until Premium exists, so the page says "more than 50". The facts come from the
+  liftboard commit messages and `CLAUDE.md`.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
