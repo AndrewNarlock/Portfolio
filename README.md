@@ -20,6 +20,10 @@ The site started as Artifact 1 for TCSS 490 (Autumn 2026), and the five project 
 | Extra 01 | Real Map Game: a Unity driving game set in Tacoma, built from OpenStreetMap data and lidar (side project, not a course artifact; [play it](https://realmapgame.pages.dev/)) | `views/extra-1.html` | Playable in the browser; map size limited by data |
 | Extra 02 | Lead Finder: a Java desktop app that finds local businesses that need a website and exports them to a CSV (side project, not a course artifact; [repo](https://github.com/AndrewNarlock/Lead-Finder)) | `views/extra-2.html` | Done |
 
+## Links to other sites
+
+Links to other websites (GitHub, the hosted Real Map Game) open in a new tab. Give each one `target="_blank" rel="noopener"` and end it with `<span class="visually-hidden"> (opens in a new tab)</span>` so screen readers say so too. Links within this site, including the Live Site links back to it, open in the same tab.
+
 ## Changing a stylesheet
 
 GitHub Pages lets browsers cache files for 10 minutes, so a visitor can get a new page with an old stylesheet. Every stylesheet link ends in a version number (`styles/home.css?v=7`). When a stylesheet changes, raise that number on every page (`index.html`, the `views/artifact-*.html` pages and the `views/extra-*.html` pages) so browsers fetch the new file.

@@ -702,3 +702,26 @@ Put the Lead Finder repo (`https://github.com/AndrewNarlock/Lead-Finder`) on the
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 21 — 2026-12-13 — Links to other sites open in a new tab
+
+**Tool:** Claude
+
+**What I asked:**
+Make links to other websites, like GitHub or the hosted Real Map Game, open in a new tab instead of
+replacing the page.
+
+**What changed:**
+- All 16 links to other sites (9 on the home page, one on each project page) now have
+  `target="_blank" rel="noopener"`. `rel="noopener"` stops the new page from reaching back into
+  this one.
+- Each ends with a hidden "(opens in a new tab)" for screen readers. The ↗ arrow already shows it
+  to sighted visitors.
+- Left alone: links within the site, the two Live Site links back to this portfolio, and the email
+  links.
+- `README.md` has a **Links to other sites** section saying how to add new ones.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
