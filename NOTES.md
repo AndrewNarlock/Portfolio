@@ -682,3 +682,23 @@ a reflection paragraph at the top.
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 20 — 2026-12-13 — Lead Finder repo link
+
+**Tool:** Claude
+
+**What I asked:**
+Put the Lead Finder repo (`https://github.com/AndrewNarlock/Lead-Finder`) on the card and the page.
+
+**What changed:**
+- Card Extra 02 gained a **GitHub** link under **View Project**, the same layout as the other cards.
+  (Entry 19 left it without links because there was no repo yet.)
+- `views/extra-2.html`: **How It Was Built** has a **View the code on GitHub** link after its first
+  paragraph, styled like the links on the artifact pages.
+- `README.md`: the Extra 02 row links the repo. No stylesheet changed, so the `?v=7` links stay.
+- The link was checked: it answers 200 to a visitor who is not signed in.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
