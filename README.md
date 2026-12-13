@@ -17,7 +17,7 @@ The site started as Artifact 1 for TCSS 490 (Autumn 2026), and the five project 
 | 03 | Deadline Widget: a Python desktop widget built with Claude ([repo](https://github.com/AndrewNarlock/deadline-widget)) | `views/artifact-3.html` | Done |
 | 04 | Open Source Contribution: a group fix for pandas issue [#71819](https://github.com/pandas-dev/pandas/issues/71819) | `views/artifact-4.html` | Done (pull request link to come) |
 | 05 | LiftBoard: a mobile app with per-gym lifting leaderboards ([repo](https://github.com/AndrewNarlock/liftboard)) | `views/artifact-5.html` | Finished (not yet on the Play Store or hosted; that needs paid accounts) |
-| Extra 01 | Real Map Game: a Unity driving game set in Tacoma, built from OpenStreetMap data and lidar (side project, not a course artifact) | `views/extra-1.html` | Playable; map size limited by data |
+| Extra 01 | Real Map Game: a Unity driving game set in Tacoma, built from OpenStreetMap data and lidar (side project, not a course artifact; [play it](https://realmapgame.pages.dev/)) | `views/extra-1.html` | Playable in the browser; map size limited by data |
 
 ## Changing a stylesheet
 

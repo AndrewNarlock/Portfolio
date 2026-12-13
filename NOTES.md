@@ -632,3 +632,24 @@ carousel on the home page for extras, then changed that to one more card in the 
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 18 — 2026-12-12 — Real Map Game play link
+
+**Tool:** Claude
+
+**What I asked:**
+I hosted the Real Map Game on Cloudflare Pages (`https://realmapgame.pages.dev/`). Link it from the
+card and the page so people can try it.
+
+**What changed:**
+- Card Extra 01 on the home page gained a **Play It** link under **View Project**, the same layout
+  as the GitHub links on cards 01–05.
+- `views/extra-1.html`: What It Is ends with a line saying the game runs in the browser and needs a
+  keyboard and mouse, and a **Play it in your browser** link styled like artifact 1's live-site link.
+- `README.md`: the Extra 01 row links the game. No stylesheet changed, so the `?v=6` links stay.
+- The link was checked: it answers 200 with the Unity Web Player page for RealMapGame.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
