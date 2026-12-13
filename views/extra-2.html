@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Extra 02: Lead Finder | Andrew Narlock</title>
+    <meta name="description"
+        content="Extra 02: Lead Finder, a Java desktop app that finds local businesses that need a website, using Google's business listings and new business permits and licenses, and exports them to a spreadsheet.">
+    <meta name="theme-color" content="#030504">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css?v=7">
+    <link rel="stylesheet" href="../styles/project.css?v=7">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="site-nav">
+        <nav class="nav-container" aria-label="Main">
+            <a href="../index.html" class="logo" aria-label="Andrew Narlock, home">
+                <span class="logo-prompt" aria-hidden="true">&gt;</span>
+                <span class="logo-text">andrew narlock</span>
+                <span class="logo-cursor" aria-hidden="true"></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="menu-bars" aria-hidden="true"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+
+            <ul class="links" id="nav-links">
+                <li><a href="../index.html" class="nav-item">Home</a></li>
+                <li class="dropdown">
+                    <button class="nav-item dropdown-toggle" type="button" aria-expanded="false"
+                        aria-controls="projects-menu">Projects <span aria-hidden="true">&#9662;</span></button>
+                    <ul class="item-container" id="projects-menu">
+                        <!-- Add a link here each time an artifact gets a page -->
+                        <li><a href="./artifact-1.html" class="item-text">01 &middot; Portfolio Website</a></li>
+                        <li><a href="./artifact-2.html" class="item-text">02 &middot; Infection</a></li>
+                        <li><a href="./artifact-3.html" class="item-text">03 &middot; Deadline Widget</a></li>
+                        <li><a href="./artifact-4.html" class="item-text">04 &middot; Open Source Contribution</a></li>
+                        <li><a href="./artifact-5.html" class="item-text">05 &middot; LiftBoard</a></li>
+                        <li><a href="./extra-1.html" class="item-text">Extra 01 &middot; Real Map Game</a></li>
+                        <li><a href="./extra-2.html" class="item-text" aria-current="page">Extra 02 &middot; Lead
+                                Finder</a></li>
+                        <li><a href="../index.html#projects" class="item-text">All projects</a></li>
+                    </ul>
+                </li>
+                <li><a href="../index.html#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== PROJECT CONTENT ===================== -->
+    <main id="main" class="project">
+        <div class="project-title-wrap">
+            <p class="project-label">Extra 02 &middot; Side project</p>
+            <h1 class="project-title">Lead Finder</h1>
+            <p class="project-summary">A desktop app that finds local businesses that need a website and turns
+                them into a spreadsheet to work through.</p>
+        </div>
+
+        <div class="project-content-container">
+
+            <section class="project-block" aria-labelledby="reflection-head">
+                <div class="project-text">
+                    <h2 id="reflection-head">Reflection</h2>
+                    <p>For this artifact I am showing a tool that I had Claude put together. I designed this
+                        tool to look for potential clients to build websites for. It was a good opportunity to
+                        work with the Google API and learning how to work with lots of data. There were a lot of
+                        bugs when it came to categorizing different businesses, but overall I was satisfied with
+                        how it came out because I was able to look up a few of the small and new businesses that
+                        I never would have found before.</p>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="about-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="about-head">What It Is</h2>
+                    <p>Lead Finder searches an area for local businesses and ranks them by how much they need a
+                        website. You pick a starting point, a distance from 5 to 100 miles and the kinds of
+                        business to look for, from restaurants and cafes to barbershops and tattoo shops, or
+                        type your own. Each business gets a score: 100 for no website at all, 90 for only a
+                        Facebook, Instagram or booking page, 85 for a broken site, and lower for sites that work
+                        but have problems, like no HTTPS, not working on phones or an old copyright year.</p>
+                    <p>A <strong>New openings</strong> mode starts from public records instead: Pierce County
+                        food permit applications and City of Tacoma business licenses from the last 30, 60 or 90
+                        days. A business that is about to open usually has no website yet, so these are the
+                        earliest leads, and some are not even on Google yet.</p>
+                    <p>The results can be sorted, opened in Google Maps, or searched for on Facebook and
+                        Instagram to find a way to get in touch. Chains and franchises are left out, since their
+                        websites are handled by head office. <strong>Export CSV</strong> saves the list for Excel
+                        or Google Sheets with empty Contacted, Response and Notes columns, so the sheet doubles
+                        as an outreach tracker.</p>
+
+                    <figure class="project-figure">
+                        <img src="../assets/img/leadFinder.PNG" width="1268" height="793"
+                            alt="The Lead Finder window. On the left, settings: a hidden Google API key, Find set to New openings (permits and licenses), look back 90 days, search from University Place, WA, a distance of 5 miles, and Restaurants and Cafes and bakeries checked. On the right, a table headed 446 leads, listing local restaurants that each score 100 with No website, along with phone numbers, distance in miles, Google ratings and review counts, and an Export CSV button.">
+                        <figcaption>A New openings search: 446 leads within 5 miles of University Place</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="project-block" aria-labelledby="built-head">
+                <div class="project-text">
+                    <h2 id="built-head">How It Was Built</h2>
+                    <p>Lead Finder is written in Java 17 with no outside libraries: the window is Swing, web
+                        requests use Java's built-in HTTP client, and it reads JSON with a small parser of its
+                        own. It runs from a single file, <code>LeadFinder.jar</code>, on Windows, Mac or Linux.</p>
+                    <ul class="project-status" aria-label="What it uses">
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> Google
+                            Places API (New): finds the businesses, with their website, phone and rating.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> Public
+                            records: the Tacoma-Pierce County Health Department's permit portal and the City of
+                            Tacoma's business license data.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> A website
+                            checker: visits each business's home page to find problems and a contact email, eight
+                            sites at a time.</li>
+                        <li class="is-done"><span class="status-mark" aria-hidden="true">[+]</span> 27 automated
+                            tests, run against a fake Google, a fake permit portal and local test servers.</li>
+                    </ul>
+                    <p>The trickiest part is coverage. Google returns at most 60 results for one search, so a
+                        single search over a big circle would miss almost everything. Lead Finder starts with one
+                        square over the area and splits any square that comes back full into four smaller ones,
+                        so busy downtowns get searched in small pieces and empty farmland stays as one. A request
+                        limit stops each search before it can run up a bill, since Google charges past the first
+                        1,000 requests a month.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Designed by Andrew Narlock</p>
+    </footer>
+
+    <script src="../scripts/navigation.js" defer></script>
+</body>
+
+</html>

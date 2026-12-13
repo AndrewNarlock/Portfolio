@@ -653,3 +653,32 @@ card and the page so people can try it.
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 19 — 2026-12-13 — Extra 02: Lead Finder
+
+**Tool:** Claude
+
+**What I asked:**
+Make an Extra 02 card and page for Lead Finder (the app in `Desktop\LeadFinder`), with a section on
+what the project is, what it was made with, the screenshot I added (`assets/img/leadFinder.PNG`), and
+a reflection paragraph at the top.
+
+**What changed:**
+- `index.html`: a seventh card, **Extra 02 · Lead Finder**, after Extra 01. Its thumbnail
+  (`assets/img/leadfinder-card.jpg`) is cropped from my screenshot: the sidebar and the top of the
+  results, without the Windows title bar. No links under it, since Lead Finder has no repo or
+  hosted version. `lead-finder` added to the `ls projects/` line in the About terminal.
+- New page `views/extra-2.html`: **Reflection** (my paragraph as written, with two spelling fixes:
+  "too look" to "to look" and "alot" to "a lot"), **What It Is**
+  (search, scores, New openings mode, chains, CSV export, with the screenshot) and **How It Was
+  Built** (Java 17 and Swing with no outside libraries, Google Places API (New), Pierce County and
+  Tacoma public records, the website checker, 27 tests, and splitting the search area into
+  squares). The facts come from the app's `README.md` and source.
+- `styles/project.css`: a `.project-figure` style for one wide screenshot with a caption.
+- Every page's Projects menu has an **Extra 02 · Lead Finder** link.
+- Stylesheet links raised from `?v=6` to `?v=7` on all eight pages. `README.md` lists Extra 02.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.

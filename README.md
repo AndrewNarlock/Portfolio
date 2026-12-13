@@ -18,10 +18,11 @@ The site started as Artifact 1 for TCSS 490 (Autumn 2026), and the five project 
 | 04 | Open Source Contribution: a group fix for pandas issue [#71819](https://github.com/pandas-dev/pandas/issues/71819) | `views/artifact-4.html` | Done (pull request link to come) |
 | 05 | LiftBoard: a mobile app with per-gym lifting leaderboards ([repo](https://github.com/AndrewNarlock/liftboard)) | `views/artifact-5.html` | Finished (not yet on the Play Store or hosted; that needs paid accounts) |
 | Extra 01 | Real Map Game: a Unity driving game set in Tacoma, built from OpenStreetMap data and lidar (side project, not a course artifact; [play it](https://realmapgame.pages.dev/)) | `views/extra-1.html` | Playable in the browser; map size limited by data |
+| Extra 02 | Lead Finder: a Java desktop app that finds local businesses that need a website and exports them to a CSV (side project, not a course artifact) | `views/extra-2.html` | Done |
 
 ## Changing a stylesheet
 
-GitHub Pages lets browsers cache files for 10 minutes, so a visitor can get a new page with an old stylesheet. Every stylesheet link ends in a version number (`styles/home.css?v=6`). When a stylesheet changes, raise that number on every page (`index.html`, the `views/artifact-*.html` pages and the `views/extra-*.html` pages) so browsers fetch the new file.
+GitHub Pages lets browsers cache files for 10 minutes, so a visitor can get a new page with an old stylesheet. Every stylesheet link ends in a version number (`styles/home.css?v=7`). When a stylesheet changes, raise that number on every page (`index.html`, the `views/artifact-*.html` pages and the `views/extra-*.html` pages) so browsers fetch the new file.
 
 ## Versions
 
