@@ -14,8 +14,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../styles/base.css?v=7">
-    <link rel="stylesheet" href="../styles/project.css?v=7">
+    <link rel="stylesheet" href="../styles/base.css?v=8">
+    <link rel="stylesheet" href="../styles/project.css?v=8">
 </head>
 
 <body>
@@ -82,7 +82,26 @@
                         to harden the application and make sure that it is running correctly. Overall, I think this
                         project was a success because it exposed me to many layers of application building that I
                         had never used before and widened my understanding of how to use AI tools effectively. The
-                        code is public on <a href="https://github.com/AndrewNarlock/liftboard" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+                        code is public on <a href="https://github.com/AndrewNarlock/liftboard" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>, and there is a <a href="#demo">narrated, captioned demo video</a> below.</p>
+                </div>
+            </section>
+
+            <!-- The player uses a copy of the video kept in this repo, because GitHub serves the original
+                 (demo/liftboard-demo.mp4 in the liftboard repo) as a download. If that video changes, copy
+                 it here again. The captions are part of the picture, so it needs no <track>. -->
+            <section class="project-block" id="demo" aria-labelledby="demo-head">
+                <div class="project-text project-text--wide">
+                    <h2 id="demo-head">Demo Video</h2>
+                    <p>A tour of the app in just over a minute, with narration and captions.</p>
+
+                    <figure class="project-figure">
+                        <video controls playsinline preload="metadata" width="1920" height="1080"
+                            poster="../assets/img/liftboard-demo-poster.jpg" aria-label="LiftBoard demo video">
+                            <source src="../assets/video/liftboard-demo.mp4" type="video/mp4">
+                            <a href="../assets/video/liftboard-demo.mp4">Download the LiftBoard demo video</a>
+                        </video>
+                        <figcaption>LiftBoard demo, 1:09</figcaption>
+                    </figure>
                 </div>
             </section>
 

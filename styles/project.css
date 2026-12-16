@@ -338,12 +338,13 @@
     box-shadow: var(--shadow-md), 0 0 40px rgba(0, 255, 102, 0.08);
 }
 
-/* One wide screenshot across a .project-text--wide panel, with a caption under it */
+/* One wide screenshot or video across a .project-text--wide panel, with a caption under it */
 .project-figure {
     margin: 1.75rem 0 0;
 }
 
-.project-figure img {
+.project-figure img,
+.project-figure video {
     display: block;
     width: 100%;
     height: auto;

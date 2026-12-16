@@ -725,3 +725,27 @@ replacing the page.
 
 **Where the AI misread me / what I adjusted:**
 - Nothing yet.
+
+---
+
+## Entry 22 — 2026-12-16 — LiftBoard demo video
+
+**Tool:** Claude
+
+**What I asked:**
+Make the LiftBoard demo video (which Claude made in the liftboard repo) playable on the Artifact 5
+page, with a link on the card to the video file in the repo.
+
+**What changed:**
+- `views/artifact-5.html` has a **Demo Video** section with a player, right after the Reflection. The
+  Reflection's demo video link, added in an earlier session, now jumps to it instead of going to GitHub.
+- The player uses a copy of the video in this repo (`assets/video/liftboard-demo.mp4`, 3.8 MB, 1:09),
+  because GitHub serves the original as a download. If the video in the liftboard repo changes, copy
+  it here again. Its captions are part of the picture, so there is no separate caption track.
+- `assets/img/liftboard-demo-poster.jpg` is the video's title screen, shown before it plays.
+- Card 05 on the home page has a **Demo Video** link to the file in the liftboard repo.
+- `styles/project.css`: `.project-figure` also styles a video. Stylesheet links raised from `?v=7` to
+  `?v=8` on all eight pages. `README.md`: the LiftBoard row links the demo video.
+
+**Where the AI misread me / what I adjusted:**
+- Nothing yet.
